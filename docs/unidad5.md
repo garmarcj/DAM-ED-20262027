@@ -34,9 +34,10 @@ Laia toma la palabra:
 > *A partir de hoy, en vuestro equipo de **3 o 4 personas**, vais a trabajar **simultáneamente sobre un único repositorio compartido en GitHub**.*
 >
 > *Si tres o cuatro desarrolladores modifican archivos sin saber qué tarea está atacando cada compañero, quién revisa qué o qué partes faltan por cerrar, el proyecto colapsará en menos de una tarde. Para evitar el choque del paso al trabajo grupal, en AzaharTech apoyamos la colaboración sobre tres pilares:*
-> 1. ***Tableros Kanban en GitHub Projects** para dar visibilidad total al avance y limitar el trabajo simultáneo.*
-> 2. ***Estimación relativa con Story Points** para repartir la carga de forma justa entre equipos de 3 y 4 miembros.*
-> 3. ***Flujo de ramas compartidas y Pull Requests** operado visualmente desde IntelliJ IDEA y GitHub para mantener siempre intacta la rama `main».*
+> 
+> 1. ***Tableros Kanban en GitHub Projects** para dar visibilidad total al avance y limitar el trabajo simultáneo.*  
+> 2. ***Estimación relativa con Story Points** para repartir la carga de forma justa entre equipos de 3 y 4 miembros.*  
+> 3. ***Flujo de ramas compartidas y Pull Requests** operado visualmente desde IntelliJ IDEA y GitHub para mantener siempre intacta la rama `main».*  
 
 **Alba Torres** asiente: *«Tener roles definidos en el equipo no significa que solo programe uno: en Scrum y Git todos somos desarrolladores que escribimos código en nuestras ramas, pero cada rol aporta un liderazgo concreto para que la maquinaria no se atasque»*.
 

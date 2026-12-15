@@ -23,7 +23,10 @@ nav:
   - Unidad 4: unidad4.md
 extra_javascript:
   - https://unpkg.com
+  - javascripts/mathjax.js
 markdown_extensions:
+  - pymdownx.arithmatex:
+        generic: true
   - admonition
   - footnotes
   - toc:
