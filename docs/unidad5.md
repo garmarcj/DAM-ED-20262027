@@ -536,10 +536,10 @@ Observa la gran ventaja de este método: **el conflicto se resuelve dentro de tu
 
 La mejor resolución de conflictos es evitar los innecesarios mediante buena ingeniería:
 
-1. **Modularidad real (separar clases y responsabilidades):** Si todo el equipo programa dentro de `Main.java`, habrá conflictos cada hora. Separad el modelo, las colecciones (`ArrayList`/`HashMap`), la lógica de negocio y la interfaz de consola en clases distintas.
-2. **PRs pequeñas y frecuentes:** No acumules 4 días de código sin fusionar. Cuanto más tarda una rama en volver a `main`, más diverge del resto del equipo.
-3. **Sincronización antes de empezar (`Ctrl + T`):** Nunca abras una nueva `feature/` sin actualizar `main`.
-4. **Comunicación en el Kanban:** Si dos tareas del Sprint 5 tocan inevitablemente el mismo archivo (por ejemplo, registrar comandos o ítems en un mapa común), el **Coordinador** avisa en la *Daily* para coordinar el orden de fusión.
+1. **Modularidad real (separar clases y responsabilidades).** Si todo el equipo programa dentro de `Main.java`, habrá conflictos cada hora. Separad el modelo, las colecciones (`ArrayList`/`HashMap`), la lógica de negocio y la interfaz de consola en clases distintas.
+2. **PRs pequeñas y frecuentes.** No acumules 4 días de código sin fusionar. Cuanto más tarda una rama en volver a `main`, más diverge del resto del equipo.
+3. **Sincronización antes de empezar (`Ctrl + T`).** Nunca abras una nueva `feature/` sin actualizar `main`.
+4. **Comunicación en el Kanban.** Si dos tareas del Sprint 5 tocan inevitablemente el mismo archivo (por ejemplo, registrar comandos o ítems en un mapa común), el **Coordinador** avisa en la *Daily* para coordinar el orden de fusión.
 
 ---
 
@@ -583,8 +583,8 @@ Se proyectan en la pizarra **3 casos reales de conflicto** adaptados a los proye
 ##### Kata 1 · Obligatoria (cinturón blanco / nivel base). Provocar y resolver un conflicto real con *3-Way Merge*
 
 * **Organización dentro del equipo:**
-  * **Equipos de 4 miembros (`Y-01`, `L-02`, `L-03`):** Dividíos en **2 parejas** (por ejemplo: *Coordinador + Portavoz* en un archivo compartido y *Resp. material + Secretario* en otro archivo compartido, o dos turnos secuenciales en un mismo archivo).
-  * **Equipos de 3 miembros (`Y-02`, `Y-03`, `Y-04`, `L-01`, `L-04`):** Trabajad en **cadena de 3** o **pareja + revisor** (*Miembro 1* y *Miembro 2* provocan el conflicto mientras *Miembro 3* actúa de observador/revisor; después *Miembro 3* repite el ciclo contra la nueva `main` para que nadie se quede sin resolver al menos un conflicto).
+  * **Equipos de 4 miembros (`Y-01`, `L-02`, `L-03`).** Dividíos en **2 parejas** (por ejemplo: *Coordinador + Portavoz* en un archivo compartido y *Resp. material + Secretario* en otro archivo compartido, o dos turnos secuenciales en un mismo archivo).
+  * **Equipos de 3 miembros (`Y-02`, `Y-03`, `Y-04`, `L-01`, `L-04`).** Trabajad en **cadena de 3** o **pareja + revisor** (*Miembro 1* y *Miembro 2* provocan el conflicto mientras *Miembro 3* actúa de observador/revisor; después *Miembro 3* repite el ciclo contra la nueva `main` para que nadie se quede sin resolver al menos un conflicto).
 * **Archivo compartido sugerido por proyecto:**
   * *Aventura conversacional:* `GestorMapa.java` o método de carga inicial de salas/objetos (`HashMap`).
   * *Motor de recomendación:* `CatalogoContenidos.java` o método de alta en `ArrayList`/`HashMap`.
@@ -837,7 +837,7 @@ En el trabajo individual de diciembre bastaba con que «en mi portátil funciona
 
 Al terminar el Sprint 5 medimos cuántos **Story Points (SP)** ha completado realmente el equipo. Esta métrica no sirve para «poner notas entre compañeros», sino para **planificar con realismo el Sprint 6**:
 
-$$\text{Velocidad del equipo (Sprint 5)} = \sum \text{Story Points de los Issues en \texttt{Done}}$$
+$$\text{Velocidad del equipo (Sprint 5)} = \sum \text{Story Points de los Issues en \text{Done}}$$
 
 * **Importante en nuestras aulas (3 vs. 4 miembros):** Un equipo de **4 miembros** (`Y-01`, `L-02`, `L-03`) tendrá normalmente una velocidad total mayor que un equipo de **3 miembros** (`Y-02`, `Y-03`, `Y-04`, `L-01`, `L-04`). Nunca se compara la velocidad absoluta entre equipos de distinto tamaño; cada equipo compara su propia velocidad respecto a lo que comprometió al inicio del sprint.
 
@@ -1064,10 +1064,10 @@ flowchart LR
     D --> E["5. PR final ➔ Merge en main<br/>(v0.5.0 / v0.5.1 si hubo parche)"]
 ```
 
-1. **Registrar el feedback en GitHub:** El **Secretario** (o **Portavoz**) crea en el repositorio al menos **1 o 2 *Issues* nuevos** en la columna `Backlog` con las mejoras o incidencias detectadas durante la *Sprint Review*.
-2. **Limpiar el tablero Kanban:** Ninguna tarjeta a medias debe quedarse atascada en `In Progress` al cambiar de sprint. Lo que no superó la *Definition of Done* vuelve a `Backlog` / `To Do` para priorizarse en el Sprint 6.
-3. **Comprobar higiene de ramas:** Verificad en GitHub (**Branches**) que las ramas temporales del Sprint 5 están borradas y en IntelliJ pulsad **`Ctrl + T`** sobre `main`.
-4. **Completar el Apartado 6 en `ed/docs/trabajo-equipo.md`:** Añadid el acta de cierre de la *Sprint Review* mediante una rama corta (`feature/docs-review-d30`) y su PR correspondiente. *(Nota: si ya habíais fijado `v0.5.0` en el Día 29 antes de este acta final, dejad `v0.5.0` como etiqueta de cierre técnico del código o publicad **`v0.5.1`** tras integrar este último documento si queréis que la Release incluya también el acta).*
+1. **Registrar el feedback en GitHub.** El **Secretario** (o **Portavoz**) crea en el repositorio al menos **1 o 2 *Issues* nuevos** en la columna `Backlog` con las mejoras o incidencias detectadas durante la *Sprint Review*.
+2. **Limpiar el tablero Kanban.** Ninguna tarjeta a medias debe quedarse atascada en `In Progress` al cambiar de sprint. Lo que no superó la *Definition of Done* vuelve a `Backlog` / `To Do` para priorizarse en el Sprint 6.
+3. **Comprobar higiene de ramas.** Verificad en GitHub (**Branches**) que las ramas temporales del Sprint 5 están borradas y en IntelliJ pulsad **`Ctrl + T`** sobre `main`.
+4. **Completar el Apartado 6 en `ed/docs/trabajo-equipo.md`.** Añadid el acta de cierre de la *Sprint Review* mediante una rama corta (`feature/docs-review-d30`) y su PR correspondiente. *(Nota: si ya habíais fijado `v0.5.0` en el Día 29 antes de este acta final, dejad `v0.5.0` como etiqueta de cierre técnico del código o publicad **`v0.5.1`** tras integrar este último documento si queréis que la Release incluya también el acta).*
 
 ##### Plantilla a añadir en `ed/docs/trabajo-equipo.md` (Apartado 6 — Cierre definitivo):
 
