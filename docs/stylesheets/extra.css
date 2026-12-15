@@ -60,3 +60,9 @@ background: #f7a7a5;
 .md-typeset .admonition-title::before {
   left: 0.5rem;
 }
+
+/* Escala la fórmula de LaTeX automáticamente solo si es más ancha que la pantalla */
+mjx-container[jax="SVG"] > svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
