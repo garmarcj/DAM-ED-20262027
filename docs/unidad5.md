@@ -175,13 +175,13 @@ Cada uno de los **4 equipos del aula** trabaja durante **10 minutos** sobre **su
 
 * **Objetivo:** poner en marcha el repositorio compartido del equipo con trazabilidad desde GitHub Projects hasta IntelliJ IDEA usando únicamente herramientas gráficas.
 * **Misión en equipo:**
-    1. **Clonar y verificar `main`:** Todos los miembros clonan el repositorio grupal del equipo en IntelliJ IDEA (**File ➔ New ➔ Project from Version Control...**) y comprueban en el widget de Git que están en **`main`**.
-    2. **Sincronización previa obligatoria:** Cada integrante pulsa **`Ctrl + T`** (*Git ➔ Update Project...*) para partir exactamente desde la misma base.
-    3. **Crear el tablero Kanban del equipo:** En la pestaña **Projects** del repositorio en GitHub, cread un tablero con plantilla **Board** nombrado según vuestra aula y equipo (por ejemplo: `Aula Y - Eq03 - Cotizador cloud` o `Aula L - Eq02 - Aventura conversacional`) con 4 columnas: **`To Do`**, **`In Progress`**, **`In Review`** y **`Done`**. *(En equipos de 4 miembros, el **Responsable material** lidera la creación de la estructura; en los de 3, el **Coordinador**).*
-    4. **Abrir 1 Issue por miembro:** Cread tantos *Issues* en `To Do` como integrantes tenga vuestro equipo (**3 Issues** en equipos de 3 miembros; **4 Issues** en `Y-01`, `L-02` y `L-03`), eligiendo tareas iniciales independientes para no pisaros desde el minuto 1 (por ejemplo: clase modelo base, colección `ArrayList`, mapa `HashMap`, validador con expresiones regulares). Cada miembro se autoasigna su *Issue* y mueve su tarjeta a **`In Progress`**.
-    5. **Crear tu rama en IntelliJ IDEA:** Haz clic en el widget de Git ➔ **`main`** ➔ **New Branch...** ➔ escribe el nombre de tu rama (ej. `feature/catalogo-cloud`, `feature/boveda-hashmap`, `feature/inventario-arraylist`, `feature/motor-fisicas-cuerpos`, `feature/recomendador-historial`) ➔ marca **Checkout branch** ➔ **Create**.
-    6. **Primer avance técnico:** Crea o edita la clase Java asignada a tu tarea en `src/main/java/...` (incluyendo un comentario Javadoc inicial que indique el propósito de la clase).
-    7. **Commit y Push de tu rama:** Pulsa **`Ctrl + K`**, selecciona únicamente tu archivo, escribe un mensaje con Conventional Commits (ej. `feat(model): creada clase base ServicioCloud para cotizador`) y confirma con **Commit**. Después pulsa **`Ctrl + Shift + K`** (*Push*), verifica que el destino remoto es **`origin/feature/...`** (nunca `origin/main`) y pulsa **Push**.
+    1. **Clonar y verificar `main`.** Todos los miembros clonan el repositorio grupal del equipo en IntelliJ IDEA (**File ➔ New ➔ Project from Version Control...**) y comprueban en el widget de Git que están en **`main`**.
+    2. **Sincronización previa obligatoria.** Cada integrante pulsa **`Ctrl + T`** (*Git ➔ Update Project...*) para partir exactamente desde la misma base.
+    3. **Crear el tablero Kanban del equipo.** En la pestaña **Projects** del repositorio en GitHub, cread un tablero con plantilla **Board** nombrado según vuestra aula y equipo (por ejemplo: `Aula Y - Equipo03 - Cotizador cloud` o `Aula L - Equipo02 - Aventura conversacional`) con 4 columnas: **`To Do`**, **`In Progress`**, **`In Review`** y **`Done`**. *(En equipos de 4 miembros, el **Responsable material** lidera la creación de la estructura; en los de 3, el **Coordinador**).*
+    4. **Abrir 1 Issue por miembro.** Cread tantos *Issues* en `To Do` como integrantes tenga vuestro equipo (**3 Issues** en equipos de 3 miembros; **4 Issues** en `Y-01`, `L-02` y `L-03`), eligiendo tareas iniciales independientes para no pisaros desde el minuto 1 (por ejemplo: clase modelo base, colección `ArrayList`, mapa `HashMap`, validador con expresiones regulares). Cada miembro se autoasigna su *Issue* y mueve su tarjeta a **`In Progress`**.
+    5. **Crear tu rama en IntelliJ IDEA.** Haz clic en el widget de Git ➔ **`main`** ➔ **New Branch...** ➔ escribe el nombre de tu rama (por ejemplo: `feature/catalogo-cloud`, `feature/boveda-hashmap`, `feature/inventario-arraylist`, `feature/motor-fisicas-cuerpos`, `feature/recomendador-historial`) ➔ marca **Checkout branch** ➔ **Create**.
+    6. **Primer avance técnico.** Crea o edita la clase Java asignada a tu tarea en `src/main/java/...` (incluyendo un comentario Javadoc inicial que indique el propósito de la clase).
+    7. **Commit y Push de tu rama.** Pulsa **`Ctrl + K`**, selecciona únicamente tu archivo, escribe un mensaje con Conventional Commits (por ejemplo: `feat(model): creada clase base ServicioCloud para cotizador`) y confirma con **Commit**. Después pulsa **`Ctrl + Shift + K`** (*Push*), verifica que el destino remoto es **`origin/feature/...`** (nunca `origin/main`) y pulsa **Push**.
 
 | Verificación tras la Kata 1 | Equipos de 3 miembros (`Y-02, Y-03, Y-04, L-01, L-04`) | Equipos de 4 miembros (`Y-01, L-02, L-03`) |
 | :--- | :--- | :--- |
@@ -326,10 +326,10 @@ Ningún desarrollador debe autoaprobar su propia *Pull Request*. En AzaharTech a
 
 Antes de pulsar **Approve** en GitHub, quien revisa comprueba cuatro puntos esenciales:
 
-1. **Trazabilidad:** La PR incluye `Closes #N` en su descripción para cerrar automáticamente el *Issue* vinculado.
-2. **Alcance limpio:** La PR modifica únicamente los archivos de su tarea (no hay ficheros temporales `.idea/` o cambios ajenos colados).
-3. **Calidad y estilo:** Nombres de clases/métodos claros en Java, uso correcto de estructuras (`ArrayList`, `HashMap`, validaciones) y comentario Javadoc inicial.
-4. **Compilación:** El código no introduce errores sintácticos evidentes ni rompe las firmas acordadas con el equipo.
+1. **Trazabilidad.** La PR incluye `Closes #N` en su descripción para cerrar automáticamente el *Issue* vinculado.
+2. **Alcance limpio.** La PR modifica únicamente los archivos de su tarea (no hay ficheros temporales `.idea/` o cambios ajenos colados).
+3. **Calidad y estilo.** Nombres de clases/métodos claros en Java, uso correcto de estructuras (`ArrayList`, `HashMap`, validaciones) y comentario Javadoc inicial.
+4. **Compilación.** El código no introduce errores sintácticos evidentes ni rompe las firmas acordadas con el equipo.
 
 ##### 2.3. El ciclo completo *PR ➔ Merge ➔ Done ➔ Sync*
 
@@ -375,11 +375,12 @@ Trabajad en vuestros equipos reales dentro del repositorio compartido siguiendo 
 
 ##### Fase 4 · Sincronización en IntelliJ IDEA y limpieza local (8 min)
 Todos los miembros del equipo realizan estos pasos en sus portátiles:
-1. En el widget inferior/superior de Git en IntelliJ IDEA, cambia a la rama **`main`** (**Checkout**).
-2. Pulsa **`Ctrl + T`** (*Git ➔ Update Project...* $\rightarrow$ *Merge incoming changes into the current branch*) para descargar a tu `main` local las clases que acaban de fusionar todos tus compañeros.
-3. Abre la carpeta `src/main/java/...` y comprueba que ya ves juntas las 3 o 4 clases creadas por todo el equipo. Pulsa **Build Project (`Ctrl + F9`)** para verificar que `main` compila limpia sin errores.
-4. Abre el widget de Git ➔ selecciona tu antigua rama local `feature/...` ya fusionada ➔ **Delete** (mantenemos el entorno limpio).
-5. Abre **Git ➔ Log (`Alt + 9`)** y observa cómo las líneas de colores de vuestras ramas convergen de nuevo en un único tronco **`main`**.
+
+1. En el widget inferior/superior de Git en IntelliJ IDEA, cambia a la rama **`main`** (**Checkout**).  
+2. Pulsa **`Ctrl + T`** (*Git ➔ Update Project...* $\rightarrow$ *Merge incoming changes into the current branch*) para descargar a tu `main` local las clases que acaban de fusionar todos tus compañeros.  
+3. Abre la carpeta `src/main/java/...` y comprueba que ya ves juntas las 3 o 4 clases creadas por todo el equipo. Pulsa **Build Project (`Ctrl + F9`)** para verificar que `main` compila limpia sin errores.  
+4. Abre el widget de Git ➔ selecciona tu antigua rama local `feature/...` ya fusionada ➔ **Delete** (mantenemos el entorno limpio).  
+5. Abre **Git ➔ Log (`Alt + 9`)** y observa cómo las líneas de colores de vuestras ramas convergen de nuevo en un único tronco **`main`**.  
 
 ---
 
