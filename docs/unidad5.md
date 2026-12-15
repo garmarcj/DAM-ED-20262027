@@ -127,10 +127,10 @@ gitGraph
 
 ##### Protocolo de oro del equipo antes de tocar código
 
-1. **Sincronizar `main` siempre antes de ramificar:** Ejecutar **Update Project (`Ctrl + T`)** desde `main` para bajar lo último que hayan fusionado tus compañeros.
-2. **Una tarjeta = una rama:** Desde `main` al día, crear la rama `feature/nombre-corto` (siempre en minúsculas y con guiones).
-3. **Commits atómicos y Push a tu rama:** Confirmar cambios locales (`Ctrl + K`) con Conventional Commits y subir **tu rama** al remoto (`Ctrl + Shift + K` $\rightarrow$ `origin/feature/nombre-corto`).
-4. **Pull Request (PR) para entrar en `main`:** Nadie hace push directo a `main`. Se abre una PR en GitHub para que otro compañero revise el cambio antes de fusionar.
+1. **Sincronizar `main` siempre antes de ramificar.** Ejecutar **Update Project (`Ctrl + T`)** desde `main` para bajar lo último que hayan fusionado tus compañeros.
+2. **Una tarjeta = una rama.** Desde `main` al día, crear la rama `feature/nombre-corto` (siempre en minúsculas y con guiones).
+3. **Commits atómicos y Push a tu rama.** Confirmar cambios locales (`Ctrl + K`) con Conventional Commits y subir **tu rama** al remoto (`Ctrl + Shift + K` $\rightarrow$ `origin/feature/nombre-corto`).
+4. **Pull Request (PR) para entrar en `main`.** Nadie hace push directo a `main`. Se abre una PR en GitHub para que otro compañero revise el cambio antes de fusionar.
 
 ---
 
@@ -147,9 +147,10 @@ Cada uno de los **4 equipos del aula** trabaja durante **10 minutos** sobre **su
 | **Simulador de físicas 2D** *(3 miembros: L-04)* | **T1:** Clase `Vector2D` y `Cuerpo` · **T2:** Lista activa de cuerpos en escena con `ArrayList` · **T3:** Registro de fuerzas/materiales por identificador en `HashMap` · **T4:** Motor completo de colisiones, gravedad, rozamiento y renderizado. |
 
 *Dinámica cronometrada:*
-1. **Planning Poker interno (5 min):** Moderados por el **Coordinador**, todos los miembros votan los Story Points (`1, 2, 3, 5, 8, 13`) de sus 4 tareas y detectan qué tarea (`T4`) debe dividirse por superar los 8 SP.
-2. **Mapa de ramas y roles (2 min):** El **Secretario** anota qué miembro se queda cada una de las primeras tareas (`T1`..`T3`, o una subtarea dividida en equipos de 4) y qué nombre de rama `feature/...` le corresponde.
-3. **Puesta en común (3 min):** El **Portavoz** de cada equipo sale a la pizarra para exponer su estimación más debatida y validar los nombres de rama con todo el aula.
+
+1. **Planning Poker interno (5 min).** Moderados por el **Coordinador**, todos los miembros votan los Story Points (`1, 2, 3, 5, 8, 13`) de sus 4 tareas y detectan qué tarea (`T4`) debe dividirse por superar los 8 SP.
+2. **Mapa de ramas y roles (2 min).** El **Secretario** anota qué miembro se queda cada una de las primeras tareas (`T1`..`T3`, o una subtarea dividida en equipos de 4) y qué nombre de rama `feature/...` le corresponde.
+3. **Puesta en común (3 min).** El **Portavoz** de cada equipo sale a la pizarra para exponer su estimación más debatida y validar los nombres de rama con todo el aula.
 
 ---
 
