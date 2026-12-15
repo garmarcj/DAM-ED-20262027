@@ -1,0 +1,1909 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+        <meta name="author" content="Cristian Garcia">
+      
+      
+        <link rel="canonical" href="https://garmarcj.github.io/DAM-ED-20262027/unidad5/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Sprint 5. Desarrollo ágil en equipo y resolución de conflictos - Entornos de desarrollo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="purple" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sprint-5-desarrollo-agil-en-equipo-y-resolucion-de-conflictos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Entornos de desarrollo" class="md-header__button md-logo" aria-label="Entornos de desarrollo" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Entornos de desarrollo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sprint 5. Desarrollo ágil en equipo y resolución de conflictos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Entornos de desarrollo" class="md-nav__button md-logo" aria-label="Entornos de desarrollo" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Entornos de desarrollo
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidad1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidad 1
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidad2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidad 2
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidad3/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidad 3
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../unidad4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Unidad 4
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#semana-13-scrum-kanban-y-ramas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Semana 13. Scrum, Kanban y ramas
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Semana 13. Scrum, Kanban y ramas">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dia-25-2-sesiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 25 - 2 sesiones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dia-26-1-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 26 - 1 sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#semana-14-conflictos-de-fusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Semana 14. Conflictos de fusión
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Semana 14. Conflictos de fusión">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dia-27-2-sesiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 27 - 2 sesiones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dia-28-1-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 28 - 1 sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#semana-15-revision-y-cierre" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Semana 15. Revisión y cierre
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Semana 15. Revisión y cierre">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#dia-29-2-sesiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 29 - 2 sesiones
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dia-30-1-sesion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Día 30 - 1 sesión
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sprint-5-desarrollo-agil-en-equipo-y-resolucion-de-conflictos">Sprint 5. Desarrollo ágil en equipo y resolución de conflictos<a class="headerlink" href="#sprint-5-desarrollo-agil-en-equipo-y-resolucion-de-conflictos" title="Permanent link">&para;</a></h1>
+<h2 id="semana-13-scrum-kanban-y-ramas">Semana 13. Scrum, Kanban y ramas<a class="headerlink" href="#semana-13-scrum-kanban-y-ramas" title="Permanent link">&para;</a></h2>
+<hr />
+<h3 id="dia-25-2-sesiones">Día 25 - 2 sesiones<a class="headerlink" href="#dia-25-2-sesiones" title="Permanent link">&para;</a></h3>
+<hr />
+<h4 id="primera-sesion-teoria-de-lobos-solitarios-a-equipo-de-ingenieria-scrum-grupal-tableros-kanban-story-points-y-flujo-compartido-en-git">Primera sesión: teoría. De lobos solitarios a equipo de ingeniería: Scrum grupal, tableros Kanban, Story Points y flujo compartido en Git<a class="headerlink" href="#primera-sesion-teoria-de-lobos-solitarios-a-equipo-de-ingenieria-scrum-grupal-tableros-kanban-story-points-y-flujo-compartido-en-git" title="Permanent link">&para;</a></h4>
+<h4 id="1-caso-guia-en-azahartech">1. Caso guía en AzaharTech<a class="headerlink" href="#1-caso-guia-en-azahartech" title="Permanent link">&para;</a></h4>
+<p>Jueves 7 de enero de 2027. Son las tres de la tarde en la sede de <strong>AzaharTech</strong> en Castellón de la Plana. Tras las vacaciones de Navidad y el cierre de la primera evaluación, el estudio retoma la actividad con un cambio de escala decisivo: termina la fase individual y arranca oficialmente la <strong>fase grupal</strong> del curso.</p>
+<p><strong>Laia Claramunt</strong> reúne en la sala de operaciones a <strong>Alba Torres</strong>, <strong>Pau Ferrer</strong> y a los <strong>ocho equipos</strong> recién constituidos entre las divisiones <strong>Aula Y</strong> y <strong>Aula L</strong>. En la pizarra digital proyecta el organigrama oficial de proyectos para el segundo trimestre junto con la evolución del sistema de control de acceso del <strong>IES El Caminàs</strong>, que en este <strong>Sprint 5</strong> incorporará estructuras dinámicas en Java (<code>ArrayList</code> y <code>HashMap</code>):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">División</th>
+<th style="text-align: center;">Equipo</th>
+<th style="text-align: left;">Proyecto asignado</th>
+<th style="text-align: center;">Tamaño</th>
+<th style="text-align: left;">Roles constituidos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>Aula Y</strong></td>
+<td style="text-align: center;"><strong>Equipo 01</strong></td>
+<td style="text-align: left;"><strong>Aventura conversacional</strong></td>
+<td style="text-align: center;">4 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Responsable material, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula Y</strong></td>
+<td style="text-align: center;"><strong>Equipo 02</strong></td>
+<td style="text-align: left;"><strong>Motor de recomendación</strong></td>
+<td style="text-align: center;">3 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula Y</strong></td>
+<td style="text-align: center;"><strong>Equipo 03</strong></td>
+<td style="text-align: left;"><strong>Cotizador cloud</strong></td>
+<td style="text-align: center;">3 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula Y</strong></td>
+<td style="text-align: center;"><strong>Equipo 04</strong></td>
+<td style="text-align: left;"><strong>Bóveda de contraseñas</strong></td>
+<td style="text-align: center;">3 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula L</strong></td>
+<td style="text-align: center;"><strong>Equipo 01</strong></td>
+<td style="text-align: left;"><strong>Cotizador cloud</strong></td>
+<td style="text-align: center;">3 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula L</strong></td>
+<td style="text-align: center;"><strong>Equipo 02</strong></td>
+<td style="text-align: left;"><strong>Aventura conversacional</strong></td>
+<td style="text-align: center;">4 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Responsable material, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula L</strong></td>
+<td style="text-align: center;"><strong>Equipo 03</strong></td>
+<td style="text-align: left;"><strong>Motor de recomendación</strong></td>
+<td style="text-align: center;">4 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Responsable material, Secretario</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>Aula L</strong></td>
+<td style="text-align: center;"><strong>Equipo 04</strong></td>
+<td style="text-align: left;"><strong>Simulador de físicas 2D</strong></td>
+<td style="text-align: center;">3 miembros</td>
+<td style="text-align: left;">Coordinador, Portavoz, Secretario</td>
+</tr>
+</tbody>
+</table>
+<p>Laia toma la palabra:</p>
+<blockquote>
+<p><em>«Equipo, bienvenidos al Sprint 5. Durante el primer trimestre habéis aprendido a programar, depurar y gestionar ramas en Git trabajando de forma individual. Cada uno era dueño absoluto de su repositorio y nadie más tocaba vuestros archivos.</em></p>
+<p><em>A partir de hoy, en vuestro equipo de <strong>3 o 4 personas</strong>, vais a trabajar <strong>simultáneamente sobre un único repositorio compartido en GitHub</strong>.</em></p>
+<p><em>Si tres o cuatro desarrolladores modifican archivos sin saber qué tarea está atacando cada compañero, quién revisa qué o qué partes faltan por cerrar, el proyecto colapsará en menos de una tarde. Para evitar el choque del paso al trabajo grupal, en AzaharTech apoyamos la colaboración sobre tres pilares:</em></p>
+<ol>
+<li><em><strong>Tableros Kanban en GitHub Projects</strong> para dar visibilidad total al avance y limitar el trabajo simultáneo.</em>  </li>
+<li><em><strong>Estimación relativa con Story Points</strong> para repartir la carga de forma justa entre equipos de 3 y 4 miembros.</em>  </li>
+<li><em><strong>Flujo de ramas compartidas y Pull Requests</strong> operado visualmente desde IntelliJ IDEA y GitHub para mantener siempre intacta la rama `main».</em>  </li>
+</ol>
+</blockquote>
+<p><strong>Alba Torres</strong> asiente: <em>«Tener roles definidos en el equipo no significa que solo programe uno: en Scrum y Git todos somos desarrolladores que escribimos código en nuestras ramas, pero cada rol aporta un liderazgo concreto para que la maquinaria no se atasque»</em>.</p>
+<hr />
+<h4 id="2-el-salto-del-trabajo-individual-al-trabajo-colaborativo-y-reparto-de-roles">2. El salto del trabajo individual al trabajo colaborativo y reparto de roles<a class="headerlink" href="#2-el-salto-del-trabajo-individual-al-trabajo-colaborativo-y-reparto-de-roles" title="Permanent link">&para;</a></h4>
+<p>Pasar de un repositorio personal a uno grupal introduce riesgos nuevos que requieren disciplina metodológica:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Dimensión</th>
+<th style="text-align: left;">Trabajo individual (1.º trimestre)</th>
+<th style="text-align: left;">Trabajo en equipo (2.º trimestre)</th>
+<th style="text-align: left;">Mecanismo ágil de solución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Visibilidad del avance</strong></td>
+<td style="text-align: left;">Cada estudiante sabe mentalmente qué ha hecho.</td>
+<td style="text-align: left;">Nadie sabe qué está programando su compañero hoy.</td>
+<td style="text-align: left;"><strong>Tablero Kanban</strong> (GitHub Projects) + revisión breve.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Reparto de carga</strong></td>
+<td style="text-align: left;">Todo el volumen recae sobre una persona.</td>
+<td style="text-align: left;">Desequilibrio entre miembros (sobre todo al comparar equipos de 3 y 4 personas).</td>
+<td style="text-align: left;"><strong>Estimación con Story Points</strong> (Planning Poker).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Integración del código</strong></td>
+<td style="text-align: left;">Commits y fusiones locales en un único equipo.</td>
+<td style="text-align: left;">3 o 4 personas editan el mismo proyecto Java a la vez.</td>
+<td style="text-align: left;"><strong>Ramas remotas compartidas</strong> + <strong>Pull Requests</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Estabilidad de <code>main</code></strong></td>
+<td style="text-align: left;">Un fallo solo detiene tu propia ejecución.</td>
+<td style="text-align: left;">Un error en <code>main</code> bloquea la compilación de todo el equipo.</td>
+<td style="text-align: left;"><strong><code>main</code> protegida</strong>; prohibido desarrollar directo en ella.</td>
+</tr>
+</tbody>
+</table>
+<h5 id="como-se-integran-vuestros-roles-en-el-flujo-agil-y-tecnico">Cómo se integran vuestros roles en el flujo ágil y técnico<a class="headerlink" href="#como-se-integran-vuestros-roles-en-el-flujo-agil-y-tecnico" title="Permanent link">&para;</a></h5>
+<p>Todos los integrantes del equipo programan, hacen commits y revisan código. Adicionalmente, cada rol oficial asume una responsabilidad de coordinación en el tablero y el repositorio:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Rol en el equipo</th>
+<th style="text-align: center;">Equipos</th>
+<th style="text-align: left;">Responsabilidad en Scrum / Kanban y GitHub</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Coordinador</strong></td>
+<td style="text-align: center;">Todos (3 y 4 miembros)</td>
+<td style="text-align: left;">Vigila el ritmo del sprint, controla el límite <em>WIP</em> del tablero Kanban, modera el <em>Planning Poker</em> y evita bloqueos entre tareas dependientes.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Portavoz</strong></td>
+<td style="text-align: center;">Todos (3 y 4 miembros)</td>
+<td style="text-align: left;">Comunica el estado del equipo, expone las estimaciones en la puesta en común, gestiona dudas funcionales y coordina el turno de <em>Code Review</em> en las <em>Pull Requests</em>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Secretario</strong></td>
+<td style="text-align: center;">Todos (3 y 4 miembros)</td>
+<td style="text-align: left;">Mantiene al día la memoria técnica (<code>ed/docs/trabajo-equipo.md</code>), verifica que cada <em>Issue</em> tenga descripción clara y comprueba la trazabilidad <em>Issue ↔ Rama ↔ PR</em>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Responsable material</strong></td>
+<td style="text-align: center;">Equipos de 4 miembros (<code>Y-01</code>, <code>L-02</code>, <code>L-03</code>)</td>
+<td style="text-align: left;">Administra la higiene del repositorio (etiquetas, columnas del tablero Kanban, <code>.gitignore</code>, estructura de paquetes) y garantiza que los recursos compartidos estén operativos para los 4 integrantes. <em>(En equipos de 3 miembros esta función se reparte entre Coordinador y Secretario).</em></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="3-scrum-en-equipo-y-tableros-kanban-con-github-projects">3. Scrum en equipo y tableros Kanban con GitHub Projects<a class="headerlink" href="#3-scrum-en-equipo-y-tableros-kanban-con-github-projects" title="Permanent link">&para;</a></h4>
+<p>En Proyecto Intermodular estáis definiendo el <strong>Product Backlog grupal</strong> de vuestro proyecto. En Entornos de Desarrollo trasladamos ese trabajo a la ejecución diaria mediante un <strong>tablero Kanban</strong> alojado en <strong>GitHub Projects</strong>.</p>
+<pre class="mermaid"><code>flowchart LR
+    B["Backlog&lt;br/&gt;(Product Backlog grupal)"] --&gt; T["To Do&lt;br/&gt;(Sprint 5 Backlog)"]
+    T --&gt; P["In Progress&lt;br/&gt;(Límite WIP: máx. 1 por miembro)"]
+    P --&gt; R["In Review&lt;br/&gt;(Pull Request abierta)"]
+    R --&gt; D["Done&lt;br/&gt;(Fusionada en main y verificada)"]</code></pre>
+<h5 id="reglas-operativas-del-tablero-en-azahartech">Reglas operativas del tablero en AzaharTech<a class="headerlink" href="#reglas-operativas-del-tablero-en-azahartech" title="Permanent link">&para;</a></h5>
+<ol>
+<li><strong>Una tarea = un <em>Issue</em> con responsable único:</strong> Nada se hace «de palabra». Cada subtarea del Sprint 5 existe como <em>Issue</em> en GitHub con un único <strong>Assignee</strong> (aunque dos compañeros puedan ayudarse, uno responde de llevarla a <code>Done</code>).</li>
+<li><strong>Límite de trabajo en curso (<em>WIP Limit</em>):</strong> Máximo <strong>1 tarjeta en <code>In Progress</code> por desarrollador</strong> (es decir, máximo 3 en curso en un equipo de 3 miembros y máximo 4 en uno de 4 miembros). Si quieres coger otra tarea, primero termina y pasa a <code>In Review</code> la que ya tienes abierta.</li>
+<li><strong>Trazabilidad total:</strong> La tarjeta en <code>In Progress</code> debe enlazarse con una rama <code>feature/</code> concreta y cerrarse automáticamente al aprobarse su <em>Pull Request</em> hacia <code>main</code>.</li>
+</ol>
+<hr />
+<h4 id="4-estimacion-agil-con-story-points">4. Estimación ágil con Story Points<a class="headerlink" href="#4-estimacion-agil-con-story-points" title="Permanent link">&para;</a></h4>
+<p>Estimar tareas en «horas exactas» suele fallar porque cada desarrollador programa a un ritmo distinto. Además, en nuestras aulas conviven equipos de <strong>3 miembros</strong> y equipos de <strong>4 miembros</strong>: un equipo de 4 podrá asumir más <strong>Story Points</strong> totales por sprint que uno de 3, pero el tamaño de cada tarea individual se mide igual en ambos.</p>
+<div class="arithmatex">\[\text{Story Points} = \text{Complejidad técnica} + \text{Volumen de trabajo} + \text{Incertidumbre / Riesgo}\]</div>
+<h5 id="escala-de-fibonacci-modificada-1-2-3-5-8-13">Escala de Fibonacci modificada (<code>1, 2, 3, 5, 8, 13</code>)<a class="headerlink" href="#escala-de-fibonacci-modificada-1-2-3-5-8-13" title="Permanent link">&para;</a></h5>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Puntuación</th>
+<th style="text-align: left;">Nivel de esfuerzo</th>
+<th style="text-align: left;">Ejemplo técnico (caso guía <em>IES El Caminàs</em> / proyectos del aula)</th>
+<th style="text-align: left;">Acción recomendada</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>1 SP</strong></td>
+<td style="text-align: left;">Trivial y muy conocido.</td>
+<td style="text-align: left;">Crear una clase entidad básica (<code>Item</code>, <code>Usuario</code>, <code>RecursoCloud</code>) o actualizar el <code>README.md</code>.</td>
+<td style="text-align: left;">Ejecutar en una sola sesión.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>2 SP</strong></td>
+<td style="text-align: left;">Sencillo, sin incertidumbre.</td>
+<td style="text-align: left;">Implementar una colección <code>ArrayList</code> con recorrido <code>for-each</code> para listar registros o movimientos.</td>
+<td style="text-align: left;">Tarea ideal para una rama individual.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3 SP</strong></td>
+<td style="text-align: left;">Moderado, exige validaciones o lógica extra.</td>
+<td style="text-align: left;">Indexar objetos en un <code>HashMap</code> por clave única con validación mediante expresión regular.</td>
+<td style="text-align: left;">Asignar a un miembro con revisión cruzada.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>5 SP</strong></td>
+<td style="text-align: left;">Complejo o con varias piezas conectadas.</td>
+<td style="text-align: left;">Algoritmo de cálculo/simulación sobre colecciones dinámicas con control de excepciones y filtros.</td>
+<td style="text-align: left;">Vigilar dependencias con otros miembros.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>8+ SP</strong></td>
+<td style="text-align: left;">Demasiado grande o incierto.</td>
+<td style="text-align: left;">Implementar de golpe toda la lógica central, menús y validaciones del proyecto.</td>
+<td style="text-align: left;"><strong>Dividir obligatoriamente</strong> en subtareas de 2 o 3 SP.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Técnica de <em>Planning Poker</em>:</strong> Los 3 o 4 miembros del equipo eligen su puntuación en secreto y la muestran a la vez. Si hay discrepancias grandes (por ejemplo, el Coordinador vota <code>2</code> y el Secretario vota <code>5</code>), <strong>no se hace la media</strong>: se debate qué complejidad o caso borde ha visto quien votó más alto y se vuelve a votar hasta alcanzar consenso.</p>
+</blockquote>
+<hr />
+<h4 id="5-flujo-de-ramas-compartidas-en-github-desde-intellij-idea">5. Flujo de ramas compartidas en GitHub desde IntelliJ IDEA<a class="headerlink" href="#5-flujo-de-ramas-compartidas-en-github-desde-intellij-idea" title="Permanent link">&para;</a></h4>
+<p>En el Sprint 4 creabas ramas <code>feature/</code> locales en tu propio portátil. Ahora cada miembro publica su rama en el <strong>repositorio remoto compartido (<code>origin</code>)</strong> para que todo el equipo pueda verla, descargarla o revisarla sin romper <code>main</code>.</p>
+<pre class="mermaid"><code>gitGraph
+   commit id: "v0.4.0 Base equipo"
+   branch "feature/modelo-base"
+   branch "feature/coleccion-hashmap"
+   checkout "feature/modelo-base"
+   commit id: "feat: clase base (Miembro 1)"
+   checkout "feature/coleccion-hashmap"
+   commit id: "feat: gestor HashMap (Miembro 2)"
+   checkout main
+   merge "feature/modelo-base" id: "PR #1 aprobada"
+   merge "feature/coleccion-hashmap" id: "PR #2 aprobada"</code></pre>
+<h5 id="protocolo-de-oro-del-equipo-antes-de-tocar-codigo">Protocolo de oro del equipo antes de tocar código<a class="headerlink" href="#protocolo-de-oro-del-equipo-antes-de-tocar-codigo" title="Permanent link">&para;</a></h5>
+<ol>
+<li><strong>Sincronizar <code>main</code> siempre antes de ramificar.</strong> Ejecutar <strong>Update Project (<code>Ctrl + T</code>)</strong> desde <code>main</code> para bajar lo último que hayan fusionado tus compañeros.</li>
+<li><strong>Una tarjeta = una rama.</strong> Desde <code>main</code> al día, crear la rama <code>feature/nombre-corto</code> (siempre en minúsculas y con guiones).</li>
+<li><strong>Commits atómicos y Push a tu rama.</strong> Confirmar cambios locales (<code>Ctrl + K</code>) con Conventional Commits y subir <strong>tu rama</strong> al remoto (<code>Ctrl + Shift + K</code> <span class="arithmatex">\(\rightarrow\)</span> <code>origin/feature/nombre-corto</code>).</li>
+<li><strong>Pull Request (PR) para entrar en <code>main</code>.</strong> Nadie hace push directo a <code>main</code>. Se abre una PR en GitHub para que otro compañero revise el cambio antes de fusionar.</li>
+</ol>
+<hr />
+<h4 id="6-actividad-activa-interactiva-planning-poker-por-proyecto-en-la-pizarra-10-minutos">6. Actividad activa interactiva: «Planning Poker por proyecto» en la pizarra (10 minutos)<a class="headerlink" href="#6-actividad-activa-interactiva-planning-poker-por-proyecto-en-la-pizarra-10-minutos" title="Permanent link">&para;</a></h4>
+<p>Cada uno de los <strong>4 equipos del aula</strong> trabaja durante <strong>10 minutos</strong> sobre <strong>su propio proyecto asignado</strong> preparando la estimación inicial de sus primeras tareas técnicas del Sprint 5 (alineadas con las colecciones dinámicas <code>ArrayList</code>/<code>HashMap</code> y expresiones regulares de Programación):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Proyecto del equipo</th>
+<th style="text-align: left;">Tareas candidatas a estimar en el equipo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Aventura conversacional</strong> <em>(4 miembros: Y-01, L-02)</em></td>
+<td style="text-align: left;"><strong>T1:</strong> Clase <code>Sala</code> y <code>Objeto</code> base · <strong>T2:</strong> Inventario del jugador con <code>ArrayList</code> · <strong>T3:</strong> Mapa de salas conectadas con <code>HashMap</code> · <strong>T4:</strong> Motor completo de parser de comandos, combates, mapa y guardado.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Motor de recomendación</strong> <em>(3 miembros Y-02 / 4 miembros L-03)</em></td>
+<td style="text-align: left;"><strong>T1:</strong> Clase <code>Contenido</code> y <code>Usuario</code> · <strong>T2:</strong> Catálogo de ítems en <code>ArrayList</code> · <strong>T3:</strong> Historial de valoraciones por usuario en <code>HashMap</code> · <strong>T4:</strong> Sistema completo de filtrado, afinidad, ranking y estadísticas.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Cotizador cloud</strong> <em>(3 miembros Y-03, L-01)</em></td>
+<td style="text-align: left;"><strong>T1:</strong> Clase <code>ServicioCloud</code> (CPU, RAM, región) · <strong>T2:</strong> Catálogo de instancias en <code>ArrayList</code> · <strong>T3:</strong> Tarifas por proveedor indexadas en <code>HashMap</code> · <strong>T4:</strong> Cotizador completo con descuentos, comparativa multi-nube y exportación.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Bóveda de contraseñas</strong> <em>(3 miembros: Y-04)</em></td>
+<td style="text-align: left;"><strong>T1:</strong> Clase <code>EntradaCredencial</code> · <strong>T2:</strong> Validación de fortaleza con regex · <strong>T3:</strong> Almacén de credenciales por servicio en <code>HashMap</code> · <strong>T4:</strong> Bóveda completa con cifrado, auditoría, generador y respaldo.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Simulador de físicas 2D</strong> <em>(3 miembros: L-04)</em></td>
+<td style="text-align: left;"><strong>T1:</strong> Clase <code>Vector2D</code> y <code>Cuerpo</code> · <strong>T2:</strong> Lista activa de cuerpos en escena con <code>ArrayList</code> · <strong>T3:</strong> Registro de fuerzas/materiales por identificador en <code>HashMap</code> · <strong>T4:</strong> Motor completo de colisiones, gravedad, rozamiento y renderizado.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Dinámica cronometrada:</em></p>
+<ol>
+<li><strong>Planning Poker interno (5 min).</strong> Moderados por el <strong>Coordinador</strong>, todos los miembros votan los Story Points (<code>1, 2, 3, 5, 8, 13</code>) de sus 4 tareas y detectan qué tarea (<code>T4</code>) debe dividirse por superar los 8 SP.</li>
+<li><strong>Mapa de ramas y roles (2 min).</strong> El <strong>Secretario</strong> anota qué miembro se queda cada una de las primeras tareas (<code>T1</code>..<code>T3</code>, o una subtarea dividida en equipos de 4) y qué nombre de rama <code>feature/...</code> le corresponde.</li>
+<li><strong>Puesta en común (3 min).</strong> El <strong>Portavoz</strong> de cada equipo sale a la pizarra para exponer su estimación más debatida y validar los nombres de rama con todo el aula.</li>
+</ol>
+<hr />
+<h4 id="segunda-sesion-dojo-de-herramientas-y-katas">Segunda sesión: dojo de herramientas y katas<a class="headerlink" href="#segunda-sesion-dojo-de-herramientas-y-katas" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>Dinámica del dojo de entrenamiento:</strong></p>
+<ul>
+<li>La <strong>Kata 1 es obligatoria</strong> para los 8 equipos: configura el tablero Kanban oficial de tu equipo en GitHub Projects, sincroniza el repositorio grupal en IntelliJ IDEA y publica una rama <code>feature/</code> por cada miembro en <code>origin</code>.</li>
+<li>Las <strong>Katas 2 y 3 son optativas y de ampliación</strong>: entrenan el registro de Story Points, la auditoría de ramas remotas en <em>Git Log</em> y la apertura de <em>Pull Requests</em> con revisión cruzada entre compañeros.</li>
+</ul>
+<pre class="mermaid"><code>flowchart LR
+    GH["GitHub Projects&lt;br/&gt;(Tablero Equipo + Issues)"] --&gt; IJ1["IntelliJ: Ctrl + T&lt;br/&gt;(Update main)"]
+    IJ1 --&gt; IJ2["Widget Git: New Branch&lt;br/&gt;(feature/...)"]
+    IJ2 --&gt; IJ3["Ctrl + K (Commit)&lt;br/&gt;Ctrl + Shift + K (Push rama)"]
+    IJ3 --&gt; PR["GitHub: Pull Request&lt;br/&gt;(In Review)"]</code></pre>
+</blockquote>
+<hr />
+<h5 id="kata-1-obligatoria-cinturon-blanco-nivel-base-tablero-kanban-del-equipo-en-github-projects-y-primera-rama-compartida-por-integrante">Kata 1 · Obligatoria (cinturón blanco / nivel base). Tablero Kanban del equipo en GitHub Projects y primera rama compartida por integrante<a class="headerlink" href="#kata-1-obligatoria-cinturon-blanco-nivel-base-tablero-kanban-del-equipo-en-github-projects-y-primera-rama-compartida-por-integrante" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> poner en marcha el repositorio compartido del equipo con trazabilidad desde GitHub Projects hasta IntelliJ IDEA usando únicamente herramientas gráficas.</li>
+<li><strong>Misión en equipo:</strong><ol>
+<li><strong>Clonar y verificar <code>main</code>.</strong> Todos los miembros clonan el repositorio grupal del equipo en IntelliJ IDEA (<strong>File ➔ New ➔ Project from Version Control...</strong>) y comprueban en el widget de Git que están en <strong><code>main</code></strong>.</li>
+<li><strong>Sincronización previa obligatoria.</strong> Cada integrante pulsa <strong><code>Ctrl + T</code></strong> (<em>Git ➔ Update Project...</em>) para partir exactamente desde la misma base.</li>
+<li><strong>Crear el tablero Kanban del equipo.</strong> En la pestaña <strong>Projects</strong> del repositorio en GitHub, cread un tablero con plantilla <strong>Board</strong> nombrado según vuestra aula y equipo (por ejemplo: <code>Aula Y - Equipo03 - Cotizador cloud</code> o <code>Aula L - Equipo02 - Aventura conversacional</code>) con 4 columnas: <strong><code>To Do</code></strong>, <strong><code>In Progress</code></strong>, <strong><code>In Review</code></strong> y <strong><code>Done</code></strong>. <em>(En equipos de 4 miembros, el <strong>Responsable material</strong> lidera la creación de la estructura; en los de 3, el <strong>Coordinador</strong>).</em></li>
+<li><strong>Abrir 1 Issue por miembro.</strong> Cread tantos <em>Issues</em> en <code>To Do</code> como integrantes tenga vuestro equipo (<strong>3 Issues</strong> en equipos de 3 miembros; <strong>4 Issues</strong> en <code>Y-01</code>, <code>L-02</code> y <code>L-03</code>), eligiendo tareas iniciales independientes para no pisaros desde el minuto 1 (por ejemplo: clase modelo base, colección <code>ArrayList</code>, mapa <code>HashMap</code>, validador con expresiones regulares). Cada miembro se autoasigna su <em>Issue</em> y mueve su tarjeta a <strong><code>In Progress</code></strong>.</li>
+<li><strong>Crear tu rama en IntelliJ IDEA.</strong> Haz clic en el widget de Git ➔ <strong><code>main</code></strong> ➔ <strong>New Branch...</strong> ➔ escribe el nombre de tu rama (por ejemplo: <code>feature/catalogo-cloud</code>, <code>feature/boveda-hashmap</code>, <code>feature/inventario-arraylist</code>, <code>feature/motor-fisicas-cuerpos</code>, <code>feature/recomendador-historial</code>) ➔ marca <strong>Checkout branch</strong> ➔ <strong>Create</strong>.</li>
+<li><strong>Primer avance técnico.</strong> Crea o edita la clase Java asignada a tu tarea en <code>src/main/java/...</code> (incluyendo un comentario Javadoc inicial que indique el propósito de la clase).</li>
+<li><strong>Commit y Push de tu rama.</strong> Pulsa <strong><code>Ctrl + K</code></strong>, selecciona únicamente tu archivo, escribe un mensaje con Conventional Commits (por ejemplo: <code>feat(model): creada clase base ServicioCloud para cotizador</code>) y confirma con <strong>Commit</strong>. Después pulsa <strong><code>Ctrl + Shift + K</code></strong> (<em>Push</em>), verifica que el destino remoto es <strong><code>origin/feature/...</code></strong> (nunca <code>origin/main</code>) y pulsa <strong>Push</strong>.</li>
+</ol>
+</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Verificación tras la Kata 1</th>
+<th style="text-align: left;">Equipos de 3 miembros (<code>Y-02, Y-03, Y-04, L-01, L-04</code>)</th>
+<th style="text-align: left;">Equipos de 4 miembros (<code>Y-01, L-02, L-03</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Tablero Kanban</strong></td>
+<td style="text-align: left;">3 tarjetas asignadas en <code>In Progress</code> (1 por miembro).</td>
+<td style="text-align: left;">4 tarjetas asignadas en <code>In Progress</code> (1 por miembro).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ramas en <code>origin</code></strong></td>
+<td style="text-align: left;">3 ramas <code>feature/...</code> distintas publicadas en GitHub.</td>
+<td style="text-align: left;">4 ramas <code>feature/...</code> distintas publicadas en GitHub.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Rama <code>main</code></strong></td>
+<td style="text-align: left;">Intacta y compilable, sin commits directos de desarrollo.</td>
+<td style="text-align: left;">Intacta y compilable, sin commits directos de desarrollo.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h5 id="kata-2-optativa-cinturon-marron-nivel-avanzado-estimacion-en-story-points-vinculo-issuerama-y-auditoria-remota-en-git-log">Kata 2 · Optativa (cinturón marrón / nivel avanzado). Estimación en Story Points, vínculo Issue–Rama y auditoría remota en <em>Git Log</em><a class="headerlink" href="#kata-2-optativa-cinturon-marron-nivel-avanzado-estimacion-en-story-points-vinculo-issuerama-y-auditoria-remota-en-git-log" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> dar visibilidad cuantitativa al esfuerzo del sprint y comprobar en tiempo real qué están haciendo los demás miembros del equipo desde IntelliJ.</li>
+<li><strong>Misión:</strong><ol>
+<li>En <strong>GitHub Projects</strong>, añadid un campo numérico llamado <code>Story Points</code> (o etiquetas <code>SP: 1</code>, <code>SP: 2</code>, <code>SP: 3</code>, <code>SP: 5</code>) y registrad la puntuación consensuada en la sesión teórica en cada <em>Issue</em> del equipo.</li>
+<li>Dentro de cada <em>Issue</em> en GitHub, utilizad el panel lateral <strong>Development</strong> para vincular manualmente su rama <code>origin/feature/...</code>.</li>
+<li>En IntelliJ IDEA, abre la herramienta <strong>Git ➔ Log</strong> (<code>Alt + 9</code>) y pulsa el icono <strong>Fetch All Remotes</strong> (flecha azul hacia abajo).</li>
+<li>Inspecciona el grafo visual: comprueba que aparecen las 3 o 4 ramas <code>origin/feature/...</code> de todo tu equipo partiendo del mismo punto de <code>origin/main</code> y haz clic sobre el commit de un compañero para revisar qué archivos ha añadido o modificado.</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h5 id="kata-3-optativa-cinturon-negro-hacker-azahartech-apertura-de-pull-request-y-revision-visual-cruzada">Kata 3 · Optativa (cinturón negro / «hacker AzaharTech»). Apertura de <em>Pull Request</em> y revisión visual cruzada<a class="headerlink" href="#kata-3-optativa-cinturon-negro-hacker-azahartech-apertura-de-pull-request-y-revision-visual-cruzada" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> preparar la integración segura hacia <code>main</code> aplicando revisión por pares (<em>Code Review</em>) antes de fusionar.</li>
+<li><strong>Misión:</strong><ol>
+<li>Cuando tu tarea inicial esté lista para revisión, ve a GitHub ➔ <strong>Pull requests</strong> ➔ <strong>New pull request</strong> (<code>base: main</code> <span class="arithmatex">\(\leftarrow\)</span> <code>compare: feature/tu-rama</code>).</li>
+<li>En la descripción escribe <code>Closes #N</code> (siendo <code>N</code> el número de tu <em>Issue</em>) y resume brevemente los cambios realizados.</li>
+<li>Asigna como <strong>Reviewer</strong> a otro compañero de tu equipo (coordinado por el <strong>Portavoz</strong> para que nadie se quede sin revisor) y pulsa <strong>Create pull request</strong>.</li>
+<li>Mueve tu tarjeta del Kanban de <code>In Progress</code> a <strong><code>In Review</code></strong>.</li>
+<li><strong>Auditoría en IntelliJ:</strong> Quien actúa como revisor despliega el widget de Git, selecciona la rama remota de su compañero (<code>origin/feature/...</code>) y pulsa <strong>Compare with Current</strong> para revisar línea a línea sus cambios en el <em>Diff Viewer</em> antes de aprobar la PR en GitHub.</li>
+</ol>
+</li>
+</ul>
+<hr />
+<h4 id="entregables-de-la-sesion">Entregables de la sesión<a class="headerlink" href="#entregables-de-la-sesion" title="Permanent link">&para;</a></h4>
+<p>Al finalizar el Día 25, cada equipo debe reflejar su organización en GitHub Projects y subir el primer apartado de la memoria técnica del Sprint 5 en <strong><code>ed/docs/trabajo-equipo.md</code></strong>:</p>
+<pre class="mermaid"><code>flowchart TD
+    subgraph Entregable["Entregables del Día 25"]
+        E1["GitHub Projects: Tablero Kanban con 3 o 4 Issues y Story Points"]
+        E2["Ramas remotas origin/feature/... publicadas por cada miembro"]
+        E3["ed/docs/trabajo-equipo.md (Apartado 1)"]
+        E4["Commit y Push visual hacia la rama de trabajo (Ctrl + K / Ctrl + Shift + K)"]
+    end
+    E1 --&gt; E4
+    E2 --&gt; E4
+    E3 --&gt; E4</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Elemento en el proyecto</th>
+<th style="text-align: left;">Contenido técnico aportado</th>
+<th style="text-align: left;">Operación gráfica en IntelliJ IDEA / GitHub</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Tablero GitHub Projects</strong></td>
+<td style="text-align: left;">Columnas Kanban configuradas, 1 <em>Issue</em> asignado por integrante (3 o 4 según equipo), Story Points y estado actualizado (<code>In Progress</code> / <code>In Review</code>).</td>
+<td style="text-align: left;">Gestión visual en la pestaña <strong>Projects</strong> del repositorio compartido.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ramas en <code>origin</code></strong></td>
+<td style="text-align: left;">Una rama <code>feature/...</code> por miembro creada desde <code>main</code> actualizada, con avance inicial y <code>main</code> intacta.</td>
+<td style="text-align: left;"><code>Ctrl + T</code> (Update) ➔ Widget Git (<strong>New Branch...</strong>) ➔ <code>Ctrl + K</code> ➔ <code>Ctrl + Shift + K</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ed/docs/trabajo-equipo.md</code></strong></td>
+<td style="text-align: left;"><strong>Apartado 1.</strong> Identificación del aula, equipo, roles oficiales, reparto inicial en Kanban con Story Points y protocolo compartido.</td>
+<td style="text-align: left;">Edición de Markdown (coordinada por el <strong>Secretario</strong>) ➔ <code>Ctrl + K</code> ➔ <strong>Commit and Push...</strong></td>
+</tr>
+</tbody>
+</table>
+<h5 id="plantilla-obligatoria-a-incorporar-en-eddocstrabajo-equipomd">Plantilla obligatoria a incorporar en <code>ed/docs/trabajo-equipo.md</code>:<a class="headerlink" href="#plantilla-obligatoria-a-incorporar-en-eddocstrabajo-equipomd" title="Permanent link">&para;</a></h5>
+<blockquote>
+<p><em>Nota: El <strong>Secretario</strong> coordina la creación/actualización inicial de este documento en una rama dedicada (por ejemplo <code>feature/docs-organizacion-equipo</code>) o junto al acuerdo inicial del equipo, adaptando las filas a <strong>3 o 4 miembros</strong> según corresponda.</em></p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="gh"># Memoria Técnica - Sprint 5: Desarrollo ágil en equipo y resolución de conflictos</span>
+
+<span class="gu">## Apartado 1: Organización ágil, roles, tablero Kanban, Story Points y flujo de ramas compartidas</span>
+
+<span class="gu">### 1. Identificación del equipo y proyecto seleccionado</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Aula y Equipo:**</span> <span class="sb">`[Aula Y / Aula L] - [Equipo 01 / 02 / 03 / 04]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Proyecto asignado:**</span> <span class="sb">`[Aventura conversacional / Motor de recomendación / Cotizador cloud / Bóveda de contraseñas / Simulador de físicas 2D]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Tamaño del equipo:**</span> <span class="sb">`[3 miembros / 4 miembros]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Enlace al tablero Kanban (GitHub Projects):**</span> <span class="sb">`[URL del tablero del equipo]`</span>
+
+<span class="gu">### 2. Estructura de roles del equipo</span>
+| Miembro | Rol oficial en el equipo | Usuario de GitHub | Responsabilidad en el flujo ágil y técnico |
+| :--- | :--- | :--- | :--- |
+| <span class="sb">`[Nombre 1]`</span> | <span class="gs">**Coordinador**</span> | <span class="sb">`@usuario1`</span> | Control de límites WIP, ritmo del sprint y moderación de Planning Poker. |
+| <span class="sb">`[Nombre 2]`</span> | <span class="gs">**Portavoz**</span> | <span class="sb">`@usuario2`</span> | Comunicación del equipo y coordinación de turnos de Code Review en PRs. |
+| <span class="sb">`[Nombre 3]`</span> | <span class="gs">**Secretario**</span> | <span class="sb">`@usuario3`</span> | Documentación en <span class="sb">`ed/docs/trabajo-equipo.md`</span> y trazabilidad Issue–Rama–PR. |
+| <span class="sb">`[Nombre 4 (si aplica)]`</span> | <span class="gs">**Responsable material**</span> | <span class="sb">`@usuario4`</span> | Higiene del repositorio, etiquetas del tablero Kanban y recursos compartidos. |
+
+<span class="gu">### 3. Reparto inicial del Sprint 5 y estimación en Story Points</span>
+| ID Issue | Tarea / Historia técnica | Responsable | Story Points | Rama asignada (<span class="sb">`feature/...`</span>) | Estado Kanban |
+| :---: | :--- | :--- | :---: | :--- | :--- |
+| <span class="sb">`#1`</span> | <span class="sb">`[Descripción de tarea inicial 1]`</span> | <span class="sb">`[Nombre 1]`</span> | <span class="sb">`[1/2/3/5]`</span> | <span class="sb">`feature/[nombre-tarea-1]`</span> | <span class="sb">`In Progress`</span> |
+| <span class="sb">`#2`</span> | <span class="sb">`[Descripción de tarea inicial 2]`</span> | <span class="sb">`[Nombre 2]`</span> | <span class="sb">`[1/2/3/5]`</span> | <span class="sb">`feature/[nombre-tarea-2]`</span> | <span class="sb">`In Progress`</span> |
+| <span class="sb">`#3`</span> | <span class="sb">`[Descripción de tarea inicial 3]`</span> | <span class="sb">`[Nombre 3]`</span> | <span class="sb">`[1/2/3/5]`</span> | <span class="sb">`feature/[nombre-tarea-3]`</span> | <span class="sb">`In Progress`</span> |
+| <span class="sb">`#4`</span> <span class="ge">*(solo equipos de 4)*</span> | <span class="sb">`[Descripción de tarea inicial 4]`</span> | <span class="sb">`[Nombre 4]`</span> | <span class="sb">`[1/2/3/5]`</span> | <span class="sb">`feature/[nombre-tarea-4]`</span> | <span class="sb">`In Progress`</span> |
+
+<span class="gu">### 4. Protocolo de trabajo colaborativo adoptado</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Sincronización previa:**</span> Uso obligatorio de <span class="ge">*Update Project*</span> (<span class="sb">`Ctrl + T`</span>) en <span class="sb">`main`</span> antes de abrir una nueva rama.
+<span class="k">-</span><span class="w"> </span><span class="gs">**Límite WIP:**</span> Máximo 1 tarjeta en <span class="sb">`In Progress`</span> de forma simultánea por cada integrante.
+<span class="k">-</span><span class="w"> </span><span class="gs">**Protección de `main`:**</span> Ningún integrante realiza commits o push directos sobre <span class="sb">`main`</span>; toda integración entra por <span class="ge">*Pull Request*</span> revisada por un compañero.
+</code></pre></div>
+<h5 id="pasos-visuales-paso-a-paso-en-intellij-idea-para-subir-eddocstrabajo-equipomd">Pasos visuales paso a paso en IntelliJ IDEA para subir <code>ed/docs/trabajo-equipo.md</code>:<a class="headerlink" href="#pasos-visuales-paso-a-paso-en-intellij-idea-para-subir-eddocstrabajo-equipomd" title="Permanent link">&para;</a></h5>
+<ol>
+<li><strong>Verificar la rama activa.</strong> Comprueba en el widget de Git que estás en tu rama <strong><code>feature/...</code></strong> (nunca en <code>main</code>).</li>
+<li><strong>Abrir el panel de confirmación.</strong> Pulsa <strong><code>Ctrl + K</code></strong> (o pestaña lateral <strong>Commit</strong> / <code>Alt + 0</code>).</li>
+<li><strong>Auditoría visual previa.</strong> Marca <code>ed/docs/trabajo-equipo.md</code> y haz doble clic para verificar en el <em>Diff Viewer</em> que figuran el aula, el equipo, los roles reales y el enlace al tablero de GitHub Projects.</li>
+<li><strong>Mensaje convencional.</strong> Escribe:
+   <code>docs(agile): creado trabajo-equipo.md con roles, kanban y story points</code></li>
+<li><strong>Confirmar y publicar en <code>origin</code>.</strong> Pulsa la flecha junto a <strong>Commit</strong> ➔ <strong>Commit and Push...</strong> (<code>Ctrl + Alt + K</code>), confirma que el destino remoto es <code>origin/feature/...</code> y pulsa <strong>Push</strong>.</li>
+</ol>
+<hr />
+<h3 id="dia-26-1-sesion">Día 26 - 1 sesión<a class="headerlink" href="#dia-26-1-sesion" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Formato de sesión única (55 minutos):</strong> En esta sesión combinamos una píldora teórica ágil (<strong>20 min</strong>) con un taller práctico guiado en equipo (<strong>30 min</strong>) y el cierre documental (<strong>5 min</strong>) para completar por primera vez el circuito completo del tablero Kanban hasta <strong><code>Done</code></strong>.</p>
+</blockquote>
+<hr />
+<h4 id="1-caso-guia-en-azahartech-el-codigo-no-existe-hasta-que-esta-en-main-5-min">1. Caso guía en AzaharTech: «El código no existe hasta que está en <code>main</code>» (5 min)<a class="headerlink" href="#1-caso-guia-en-azahartech-el-codigo-no-existe-hasta-que-esta-en-main-5-min" title="Permanent link">&para;</a></h4>
+<p>Viernes por la mañana en <strong>AzaharTech</strong>. Ayer, en la sesión del Día 25, los <strong>8 equipos</strong> de <strong>Aula Y</strong> y <strong>Aula L</strong> crearon sus tableros Kanban y publicaron sus primeras ramas <code>feature/...</code> en GitHub. Sin embargo, al abrir la rama <code>main</code> de cualquiera de los proyectos (<em>Aventura conversacional</em>, <em>Motor de recomendación</em>, <em>Cotizador cloud</em>, <em>Bóveda de contraseñas</em> o <em>Simulador de físicas 2D</em>), ocurre algo curioso: <strong>todavía no hay nada integrado</strong>. Cada clase vive aislada en la rama de su autor.</p>
+<p><strong>Pau Ferrer</strong> proyecta el grafo de ramas de uno de los equipos y lanza la advertencia del día:</p>
+<blockquote>
+<p><em>«En desarrollo profesional, un código que se queda en una rama <code>feature/</code> durante días es código invisible para el resto del equipo. Hoy vamos a cerrar el círculo por primera vez: haremos una <strong>Daily Scrum</strong> exprés mirando el tablero Kanban, aplicaremos <strong>revisión cruzada (Code Review)</strong> sobre las Pull Requests de vuestros compañeros, las integraremos de forma segura en <strong><code>main</code></strong> y sincronizaremos todos los ordenadores del equipo para comprobar que el proyecto compila unido».</em></p>
+</blockquote>
+<p><strong>Alba Torres</strong> añade: <em>«Además, aprenderéis la regla de higiene más olvidada en los equipos novatos: qué hay que hacer <strong>justo después</strong> de pulsar el botón verde de Merge para no arrastrar ramas fantasma ni desactualizar vuestro IntelliJ».</em></p>
+<hr />
+<h4 id="2-pildora-teorica-daily-scrum-code-review-y-ciclo-post-fusion-15-min">2. Píldora teórica: Daily Scrum, Code Review y ciclo post-fusión (15 min)<a class="headerlink" href="#2-pildora-teorica-daily-scrum-code-review-y-ciclo-post-fusion-15-min" title="Permanent link">&para;</a></h4>
+<h5 id="21-la-daily-scrum-mirando-el-tablero-de-derecha-a-izquierda">2.1. La <em>Daily Scrum</em> mirando el tablero de derecha a izquierda<a class="headerlink" href="#21-la-daily-scrum-mirando-el-tablero-de-derecha-a-izquierda" title="Permanent link">&para;</a></h5>
+<p>En Scrum, la <strong>Daily Scrum</strong> es una reunión diaria breve (máximo 15 minutos en empresa; <strong>5 minutos</strong> en el aula) en la que el equipo sincroniza su trabajo respondiendo a tres preguntas:</p>
+<ol>
+<li><strong>¿Qué avancé desde la última sesión?</strong></li>
+<li><strong>¿Qué voy a hacer hoy?</strong></li>
+<li><strong>¿Tengo algún bloqueo o dependencia con otro compañero?</strong></li>
+</ol>
+<blockquote>
+<p><strong>Regla de oro de Kanban (<code>Walk the Board</code>):</strong> En lugar de hablar por turnos aleatorios, el <strong>Coordinador</strong> recorre el tablero <strong>de derecha a izquierda</strong>: primero <strong><code>In Review</code></strong> (para desatascar cuanto antes las Pull Requests pendientes de aprobar), luego <strong><code>In Progress</code></strong> y por último <strong><code>To Do</code></strong>. Priorizar terminar lo empezado vale más que empezar tareas nuevas.</p>
+</blockquote>
+<h5 id="22-code-review-revision-por-pares-que-revisar-antes-de-aprobar">2.2. <em>Code Review</em> (revisión por pares): qué revisar antes de aprobar<a class="headerlink" href="#22-code-review-revision-por-pares-que-revisar-antes-de-aprobar" title="Permanent link">&para;</a></h5>
+<p>Ningún desarrollador debe autoaprobar su propia <em>Pull Request</em>. En AzaharTech aplicamos una <strong>rueda de revisión cruzada</strong> adaptada al tamaño de cada equipo:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Tamaño de equipo</th>
+<th style="text-align: left;">Equipos</th>
+<th style="text-align: left;">Rueda de revisión (<em>Code Review</em>)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>3 miembros</strong></td>
+<td style="text-align: left;"><code>Y-02</code>, <code>Y-03</code>, <code>Y-04</code>, <code>L-01</code>, <code>L-04</code></td>
+<td style="text-align: left;"><strong>Coordinador</strong> ➔ revisa a <strong>Portavoz</strong> ➔ revisa a <strong>Secretario</strong> ➔ revisa a <strong>Coordinador</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4 miembros</strong></td>
+<td style="text-align: left;"><code>Y-01</code>, <code>L-02</code>, <code>L-03</code></td>
+<td style="text-align: left;"><strong>Coordinador</strong> ➔ revisa a <strong>Portavoz</strong> ➔ revisa a <strong>Resp. material</strong> ➔ revisa a <strong>Secretario</strong> ➔ revisa a <strong>Coordinador</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Antes de pulsar <strong>Approve</strong> en GitHub, quien revisa comprueba cuatro puntos esenciales:</p>
+<ol>
+<li><strong>Trazabilidad.</strong> La PR incluye <code>Closes #N</code> en su descripción para cerrar automáticamente el <em>Issue</em> vinculado.</li>
+<li><strong>Alcance limpio.</strong> La PR modifica únicamente los archivos de su tarea (no hay ficheros temporales <code>.idea/</code> o cambios ajenos colados).</li>
+<li><strong>Calidad y estilo.</strong> Nombres de clases/métodos claros en Java, uso correcto de estructuras (<code>ArrayList</code>, <code>HashMap</code>, validaciones) y comentario Javadoc inicial.</li>
+<li><strong>Compilación.</strong> El código no introduce errores sintácticos evidentes ni rompe las firmas acordadas con el equipo.</li>
+</ol>
+<h5 id="23-el-ciclo-completo-pr-merge-done-sync">2.3. El ciclo completo <em>PR ➔ Merge ➔ Done ➔ Sync</em><a class="headerlink" href="#23-el-ciclo-completo-pr-merge-done-sync" title="Permanent link">&para;</a></h5>
+<p>Integrar una rama en <code>main</code> no termina al pulsar <strong>Merge</strong> en el navegador. Todo el equipo debe completar la sincronización local en IntelliJ IDEA:</p>
+<pre class="mermaid"><code>sequenceDiagram
+    actor Autor as Autor (Rama feature)
+    actor Rev as Revisor (Compañero)
+    participant GH as GitHub (PR + Kanban)
+    participant IJ as IntelliJ de todo el equipo
+
+    Autor-&gt;&gt;GH: Abre Pull Request (Closes #N) y mueve a "In Review"
+    Rev-&gt;&gt;GH: Revisa diff, deja comentario y pulsa "Approve"
+    Autor-&gt;&gt;GH: Pulsa "Merge pull request" y luego "Delete branch"
+    GH--&gt;&gt;GH: Issue #N se cierra y tarjeta pasa a "Done"
+    IJ-&gt;&gt;IJ: Cambiar a rama main y pulsar Ctrl + T (Update Project)
+    IJ-&gt;&gt;IJ: Borrar rama local feature/... ya fusionada
+    IJ-&gt;&gt;IJ: Compilar/ejecutar para validar main integrada</code></pre>
+<blockquote>
+<p><strong>¿Y si aparece un conflicto al intentar hacer Merge?</strong>
+Si en el Día 25 cada integrante creó una clase independiente de su proyecto (por ejemplo, <code>Sala.java</code> y <code>Objeto.java</code>), GitHub mostrará <strong><code>Able to merge</code></strong> en verde. Si por casualidad dos compañeros editaron el mismo archivo (como <code>Main.java</code> o <code>README.md</code>) y GitHub avisa de conflicto, <strong>no forcéis nada</strong>: dejad esa PR marcada con un comentario como primer caso real para trabajar la <strong>resolución visual de conflictos</strong> en la <strong>Semana 14</strong>, y fusionad hoy las PRs limpias.</p>
+</blockquote>
+<hr />
+<h4 id="3-taller-guiado-en-equipo-primera-integracion-real-en-main-30-min">3. Taller guiado en equipo: primera integración real en <code>main</code> (30 min)<a class="headerlink" href="#3-taller-guiado-en-equipo-primera-integracion-real-en-main-30-min" title="Permanent link">&para;</a></h4>
+<p>Trabajad en vuestros equipos reales dentro del repositorio compartido siguiendo estas cuatro fases cronometradas:</p>
+<h5 id="fase-1-daily-scrum-frente-al-tablero-5-min">Fase 1 · <em>Daily Scrum</em> frente al tablero (5 min)<a class="headerlink" href="#fase-1-daily-scrum-frente-al-tablero-5-min" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Abrid la pestaña <strong>Projects</strong> en GitHub.</li>
+<li>Moderados por el <strong>Coordinador</strong>, revisad las 3 o 4 tarjetas de <strong><code>In Progress</code></strong>: comprobad que cada miembro tiene su rama <code>feature/...</code> publicada en GitHub y decidid el orden en que pasarán a revisión.</li>
+</ol>
+<h5 id="fase-2-apertura-de-pull-requests-y-code-review-cruzado-12-min">Fase 2 · Apertura de <em>Pull Requests</em> y <em>Code Review</em> cruzado (12 min)<a class="headerlink" href="#fase-2-apertura-de-pull-requests-y-code-review-cruzado-12-min" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Cada integrante que haya completado su clase inicial abre su <strong>Pull Request</strong> en GitHub (<code>base: main</code> <span class="arithmatex">\(\leftarrow\)</span> <code>compare: feature/su-rama</code>), escribe <code>Closes #N</code> en la descripción, asigna a su <strong>Reviewer</strong> según la rueda de equipo y mueve la tarjeta a <strong><code>In Review</code></strong>.</li>
+<li>El <strong>Reviewer</strong> abre la pestaña <strong>Files changed</strong> en GitHub (o usa <strong>Compare with Current</strong> desde el widget de Git en IntelliJ IDEA) y añade <strong>al menos 1 comentario de revisión</strong> constructivo (una mejora de Javadoc, legibilidad, o validación de tipos) antes de enviar su aprobación (<strong>Review changes ➔ Approve</strong>).</li>
+</ol>
+<h5 id="fase-3-fusion-en-main-y-limpieza-en-github-5-min">Fase 3 · Fusión en <code>main</code> y limpieza en GitHub (5 min)<a class="headerlink" href="#fase-3-fusion-en-main-y-limpieza-en-github-5-min" title="Permanent link">&para;</a></h5>
+<ol>
+<li>El autor de cada PR aprobada pulsa <strong>Merge pull request</strong> ➔ <strong>Confirm merge</strong> (el <strong>Portavoz</strong> coordina el orden si varias PRs entran seguidas).</li>
+<li>Inmediatamente después, pulsad el botón <strong>Delete branch</strong> en GitHub para eliminar la rama remota ya integrada.</li>
+<li>Verificad en el tablero de <strong>GitHub Projects</strong> que el <em>Issue</em> se ha cerrado y la tarjeta ha pasado automáticamente a <strong><code>Done</code></strong>.</li>
+</ol>
+<h5 id="fase-4-sincronizacion-en-intellij-idea-y-limpieza-local-8-min">Fase 4 · Sincronización en IntelliJ IDEA y limpieza local (8 min)<a class="headerlink" href="#fase-4-sincronizacion-en-intellij-idea-y-limpieza-local-8-min" title="Permanent link">&para;</a></h5>
+<p>Todos los miembros del equipo realizan estos pasos en sus portátiles:</p>
+<ol>
+<li>En el widget inferior/superior de Git en IntelliJ IDEA, cambia a la rama <strong><code>main</code></strong> (<strong>Checkout</strong>).  </li>
+<li>Pulsa <strong><code>Ctrl + T</code></strong> (<em>Git ➔ Update Project...</em> <span class="arithmatex">\(\rightarrow\)</span> <em>Merge incoming changes into the current branch</em>) para descargar a tu <code>main</code> local las clases que acaban de fusionar todos tus compañeros.  </li>
+<li>Abre la carpeta <code>src/main/java/...</code> y comprueba que ya ves juntas las 3 o 4 clases creadas por todo el equipo. Pulsa <strong>Build Project (<code>Ctrl + F9</code>)</strong> para verificar que <code>main</code> compila limpia sin errores.  </li>
+<li>Abre el widget de Git ➔ selecciona tu antigua rama local <code>feature/...</code> ya fusionada ➔ <strong>Delete</strong> (mantenemos el entorno limpio).  </li>
+<li>Abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong> y observa cómo las líneas de colores de vuestras ramas convergen de nuevo en un único tronco <strong><code>main</code></strong>.  </li>
+</ol>
+<hr />
+<h4 id="4-cierre-y-entregable-de-la-sesion-5-min">4. Cierre y entregable de la sesión (5 min)<a class="headerlink" href="#4-cierre-y-entregable-de-la-sesion-5-min" title="Permanent link">&para;</a></h4>
+<p>Para dejar constancia del primer ciclo completo de integración, el <strong>Secretario</strong> (en una nueva rama corta <code>feature/docs-integracion-d26</code> creada desde <code>main</code> ya actualizada con <code>Ctrl + T</code>, que luego pasará por PR rápida) añade el <strong>Apartado 2</strong> al documento <strong><code>ed/docs/trabajo-equipo.md</code></strong>.</p>
+<h5 id="plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-2">Plantilla a añadir en <code>ed/docs/trabajo-equipo.md</code> (Apartado 2):<a class="headerlink" href="#plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-2" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="gu">## Apartado 2: Daily Scrum, revisión cruzada (Code Review) e integración en main</span>
+
+<span class="gu">### 1. Registro de Daily Scrum (Semana 13 - Día 26)</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Moderador (Coordinador):**</span> <span class="sb">`[Nombre]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Resumen del estado del tablero antes de integrar:**</span> <span class="sb">`[Ej.: 3/4 tarjetas listas en In Progress, sin bloqueos de compilación]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Impedimentos detectados:**</span> <span class="sb">`[Ninguno / Detalle del bloqueo]`</span>
+
+<span class="gu">### 2. Registro de Pull Requests revisadas y fusionadas en main</span>
+| ID PR | Issue cerrado (<span class="sb">`Closes #N`</span>) | Autor de la rama | Revisor asignado | Comentario clave de Code Review | Estado final |
+| :---: | :---: | :--- | :--- | :--- | :---: |
+| <span class="sb">`#...`</span> | <span class="sb">`#1`</span> | <span class="sb">`[Nombre 1]`</span> | <span class="sb">`[Nombre 2]`</span> | <span class="sb">`[Ej.: Añadido Javadoc en constructor / OK]`</span> | <span class="sb">`Done`</span> (Merge en <span class="sb">`main`</span>) |
+| <span class="sb">`#...`</span> | <span class="sb">`#2`</span> | <span class="sb">`[Nombre 2]`</span> | <span class="sb">`[Nombre 3]`</span> | <span class="sb">`[Ej.: Verificada firma de ArrayList / OK]`</span> | <span class="sb">`Done`</span> (Merge en <span class="sb">`main`</span>) |
+| <span class="sb">`#...`</span> | <span class="sb">`#3`</span> | <span class="sb">`[Nombre 3]`</span> | <span class="sb">`[Nombre 1 o 4]`</span> | <span class="sb">`[Ej.: Limpieza de imports / OK]`</span> | <span class="sb">`Done`</span> (Merge en <span class="sb">`main`</span>) |
+| <span class="sb">`#...`</span> <span class="ge">*(si 4)*</span> | <span class="sb">`#4`</span> | <span class="sb">`[Nombre 4]`</span> | <span class="sb">`[Nombre 1]`</span> | <span class="sb">`[Ej.: Validación regex revisada / OK]`</span> | <span class="sb">`Done`</span> (Merge en <span class="sb">`main`</span>) |
+
+<span class="gu">### 3. Verificación post-fusión en IntelliJ IDEA</span>
+<span class="k">- [ ]</span> Todos los miembros han actualizado <span class="sb">`main`</span> mediante <span class="gs">**Update Project (`Ctrl + T`)**</span>.
+<span class="k">- [ ]</span> Las ramas remotas y locales ya integradas han sido eliminadas.
+<span class="k">- [ ]</span> El proyecto compila (<span class="sb">`Ctrl + F9`</span>) en <span class="sb">`main`</span> con todas las aportaciones del equipo unidas.
+</code></pre></div>
+<h5 id="subida-visual-en-intellij-idea-para-el-secretario-y-el-equipo">Subida visual en IntelliJ IDEA (para el Secretario y el equipo):<a class="headerlink" href="#subida-visual-en-intellij-idea-para-el-secretario-y-el-equipo" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Desde <code>main</code> actualizada (<code>Ctrl + T</code>), crea <code>feature/docs-integracion-d26</code>.</li>
+<li>Edita <code>ed/docs/trabajo-equipo.md</code> añadiendo el Apartado 2.</li>
+<li>Pulsa <strong><code>Ctrl + K</code></strong>, escribe <code>docs(agile): registrado code review y primer merge en main</code> y pulsa <strong>Commit and Push...</strong> (<code>Ctrl + Alt + K</code>).</li>
+<li>Abre la PR en GitHub, pide aprobación rápida al <strong>Coordinador</strong> o <strong>Portavoz</strong> y fusiona en <code>main</code>.</li>
+</ol>
+<blockquote>
+<p><strong>Avance para la Semana 14:</strong> Ahora que todas las clases base conviven en <code>main</code>, en la próxima sesión varios compañeros trabajaréis sobre archivos compartidos (como el menú principal o el gestor central de colecciones) y aprenderéis a <strong>detectar y resolver conflictos de fusión</strong> de forma visual con la herramienta <em>3-Way Merge</em> de IntelliJ IDEA.</p>
+</blockquote>
+<hr />
+<h2 id="semana-14-conflictos-de-fusion">Semana 14. Conflictos de fusión<a class="headerlink" href="#semana-14-conflictos-de-fusion" title="Permanent link">&para;</a></h2>
+<hr />
+<h3 id="dia-27-2-sesiones">Día 27 - 2 sesiones<a class="headerlink" href="#dia-27-2-sesiones" title="Permanent link">&para;</a></h3>
+<hr />
+<h4 id="primera-sesion-teoria-cuando-dos-ramas-chocan-anatomia-de-un-conflicto-y-fusion-visual-a-tres-vias-3-way-merge">Primera sesión: teoría. Cuando dos ramas chocan: anatomía de un conflicto y fusión visual a tres vías (<em>3-Way Merge</em>)<a class="headerlink" href="#primera-sesion-teoria-cuando-dos-ramas-chocan-anatomia-de-un-conflicto-y-fusion-visual-a-tres-vias-3-way-merge" title="Permanent link">&para;</a></h4>
+<h4 id="1-caso-guia-en-azahartech_1">1. Caso guía en AzaharTech<a class="headerlink" href="#1-caso-guia-en-azahartech_1" title="Permanent link">&para;</a></h4>
+<p>Miércoles 13 de enero de 2027. En <strong>AzaharTech</strong> avanza la segunda semana del Sprint 5. Los equipos de <strong>Aula Y</strong> y <strong>Aula L</strong> ya tienen sus primeras clases base integradas en <code>main</code>, y ahora varios desarrolladores necesitan conectar sus módulos dentro de los mismos archivos centrales del proyecto.</p>
+<p>En el proyecto piloto del <strong>IES El Caminàs</strong>, <strong>Pau Ferrer</strong> y <strong>Alba Torres</strong> han trabajado durante la mañana en dos tareas distintas pero conectadas al mismo archivo <code>GestorAccesos.java</code> (el gestor que almacena los pases diarios en un <code>HashMap&lt;String, PaseQR&gt;</code>):</p>
+<ul>
+<li><strong>Pau</strong> (<code>feature/registro-entradas</code>) ha modificado el método <code>registrarMovimiento()</code> para validar el formato del código QR con una expresión regular y guardarlo en el mapa.</li>
+<li><strong>Alba</strong> (<code>feature/filtro-aforo</code>) ha modificado <strong>exactamente las mismas líneas</strong> del método <code>registrarMovimiento()</code> para comprobar primero si el aula ha superado el aforo máximo antes de insertar en el mapa.</li>
+</ul>
+<p>Pau abre su <em>Pull Request</em> primero y la fusiona en <code>main</code> sin problemas. Cinco minutos después, Alba abre su <em>Pull Request</em> en GitHub y salta una franja de advertencia que detiene el botón verde:</p>
+<blockquote>
+<p><strong><code>This branch has conflicts that must be resolved</code></strong></p>
+</blockquote>
+<p>Alba frunce el ceño: <em>«¿Me he cargado el repositorio?»</em>. <strong>Laia Claramunt</strong> sonríe y proyecta la pantalla de Alba para toda la sala:</p>
+<blockquote>
+<p><em>«Tranquila, Alba: un conflicto en Git <strong>no es un error ni un fallo tuyo</strong>. Es el mecanismo de seguridad más valioso del control de versiones. Git ha detectado que dos personas habéis cambiado las mismas líneas de un archivo por caminos distintos y, en lugar de machacar silenciosamente el trabajo de Pau o el tuyo, se detiene para pedir <strong>criterio de ingeniería humano</strong>.</em></p>
+<p><em>Hoy aprenderéis exactamente por qué ocurren los conflictos, cómo resolverlos con precisión quirúrgica usando el <strong>3-Way Merge visual de IntelliJ IDEA</strong> (sin tocar la consola) y cómo diseñar vuestras clases para reducirlos al mínimo».</em></p>
+</blockquote>
+<hr />
+<h4 id="2-cuando-ocurre-un-conflicto-y-cuando-git-fusiona-solo">2. ¿Cuándo ocurre un conflicto y cuándo Git fusiona solo?<a class="headerlink" href="#2-cuando-ocurre-un-conflicto-y-cuando-git-fusiona-solo" title="Permanent link">&para;</a></h4>
+<p>Git es capaz de fusionar automáticamente casi todo el trabajo paralelo de un equipo mediante <strong>auto-merge</strong>, siempre que los cambios no se pisen entre sí:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Situación entre Rama A (<code>main</code>) y Rama B (<code>feature/...</code>)</th>
+<th style="text-align: center;">Resultado en Git</th>
+<th style="text-align: left;">Explicación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Modifican <strong>archivos distintos</strong> (ej. <code>Sala.java</code> y <code>Objeto.java</code>).</td>
+<td style="text-align: center;"><strong>Auto-merge</strong></td>
+<td style="text-align: left;">No existe solapamiento; Git combina ambos archivos automáticamente.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Modifican el <strong>mismo archivo en zonas separadas</strong> (ej. línea 15 y línea 80).</td>
+<td style="text-align: center;"><strong>Auto-merge</strong></td>
+<td style="text-align: left;">Git aplica cada cambio en su bloque correspondiente sin preguntar.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Modifican <strong>la misma línea o líneas contiguas</strong> del mismo archivo.</td>
+<td style="text-align: center;"><strong>CONFLICTO</strong></td>
+<td style="text-align: left;">Git no sabe qué versión debe prevalecer ni si deben combinarse ambas.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Una rama <strong>modifica</strong> un archivo y la otra lo <strong>elimina</strong> o renombra.</td>
+<td style="text-align: center;"><strong>CONFLICTO</strong></td>
+<td style="text-align: left;">Git pregunta si conservar el archivo editado o confirmar su borrado.</td>
+</tr>
+</tbody>
+</table>
+<h5 id="que-ocurre-bajo-el-capo-el-ancestro-comun">¿Qué ocurre «bajo el capó»? El ancestro común<a class="headerlink" href="#que-ocurre-bajo-el-capo-el-ancestro-comun" title="Permanent link">&para;</a></h5>
+<p>Para entender cómo resuelve Git una fusión, no basta con mirar tu archivo y el de tu compañero. Git compara <strong>tres puntos en el tiempo</strong> (por eso se llama <strong>fusión a tres vías</strong> o <strong><em>3-Way Merge</em></strong>):</p>
+<pre class="mermaid"><code>gitGraph
+   commit id: "Ancestro común (Base)"
+   branch "feature/filtro-aforo"
+   checkout main
+   commit id: "Rama main (Pau: añade regex)"
+   checkout "feature/filtro-aforo"
+   commit id: "Rama feature (Alba: añade aforo)"</code></pre>
+<p>Si en el disco llegaras a abrir un archivo en conflicto con un editor de texto plano, verías unas marcas especiales (<code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>, <code>=======</code>, <code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code>). <strong>En IntelliJ IDEA nunca tendrás que editar esas marcas a mano</strong>: el IDE las interpreta y te abre una interfaz gráfica comparativa de tres paneles.</p>
+<hr />
+<h4 id="3-la-herramienta-visual-3-way-merge-de-intellij-idea">3. La herramienta visual <em>3-Way Merge</em> de IntelliJ IDEA<a class="headerlink" href="#3-la-herramienta-visual-3-way-merge-de-intellij-idea" title="Permanent link">&para;</a></h4>
+<p>Cuando se produce un conflicto durante una fusión en IntelliJ IDEA, aparece el cuadro <strong>Conflicts</strong> con la lista de archivos afectados. Al seleccionar un archivo y pulsar <strong>Merge...</strong>, se abre la ventana más importante de este sprint:</p>
+<div class="highlight"><pre><span></span><code>+---------------------------+---------------------------+---------------------------+
+|   Your version (Local)    |          Result           | Changes from server (main)|
+|  (Tu rama feature/...)    |   (Resultado unificado)   |  (Lo que ya hay en main)  |
++---------------------------+---------------------------+---------------------------+
+|                           |                           |                           |
+|  Tu código nuevo    [&gt;&gt;]  |  Aquí construyes el       |  [&lt;&lt;]  Código de tu       |
+|  resaltado en azul        |  código definitivo que    |        compañero en       |
+|  o rojo (conflicto)       |  quedará tras el merge    |        verde o rojo       |
+|                           |                           |                           |
++---------------------------+---------------------------+---------------------------+
+</code></pre></div>
+<h5 id="controles-clave-del-panel-3-way-merge">Controles clave del panel <em>3-Way Merge</em><a class="headerlink" href="#controles-clave-del-panel-3-way-merge" title="Permanent link">&para;</a></h5>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Elemento en pantalla</th>
+<th style="text-align: left;">Qué hace</th>
+<th style="text-align: left;">Cuándo usarlo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Flecha <code>&gt;&gt;</code> (Accept Left)</strong></td>
+<td style="text-align: left;">Copia tu bloque izquierdo al panel central <code>Result</code>.</td>
+<td style="text-align: left;">Cuando tu cambio debe ir antes o sustituir al del compañero.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Flecha <code>&lt;&lt;</code> (Accept Right)</strong></td>
+<td style="text-align: left;">Copia el bloque derecho (<code>main</code>) al panel central <code>Result</code>.</td>
+<td style="text-align: left;">Cuando el código que ya entró en <code>main</code> es el correcto o debe ir primero.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Ambos (<code>&gt;&gt;</code> y luego <code>&lt;&lt;</code>)</strong></td>
+<td style="text-align: left;">Añade <strong>los dos bloques</strong> uno tras otro en el panel central.</td>
+<td style="text-align: left;"><strong>El caso más habitual en equipo:</strong> ambos compañeros añadisteis un método, una constante, un caso de <code>switch</code> o una entrada de <code>HashMap</code> y necesitáis conservar los dos.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Botón <code>×</code> (Ignore)</strong></td>
+<td style="text-align: left;">Descarta ese bloque de cambios.</td>
+<td style="text-align: left;">Cuando un cambio era de prueba o quedó obsoleto.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Edición directa en <code>Result</code></strong></td>
+<td style="text-align: left;">Permite escribir/ajustar sintaxis directamente en el centro.</td>
+<td style="text-align: left;">Cuando al combinar ambos bloques sobra una llave <code>}</code>, falta un punto y coma o hay que fusionar dos condiciones <code>if</code> en una sola.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Apply Non-Conflicting Changes</strong></td>
+<td style="text-align: left;">Botón superior (dos flechas hacia el centro) que aplica automáticamente todas las líneas verdes/azules que <strong>no</strong> chocan.</td>
+<td style="text-align: left;">Siempre al abrir archivos largos para limpiar ruido visual y centrarse solo en las franjas rojas.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Regla de oro:</strong> Si pulsas los botones globales <strong>Accept Yours</strong> o <strong>Accept Theirs</strong> en la ventana inicial de <em>Conflicts</em>, <strong>borrarás por completo</strong> todo el trabajo del otro compañero en ese archivo. En desarrollo colaborativo, casi siempre debes pulsar <strong>Merge...</strong> y combinar ambos cambios con criterio.</p>
+</blockquote>
+<hr />
+<h4 id="4-flujo-seguro-para-desbloquear-una-pull-request-con-conflictos">4. Flujo seguro para desbloquear una <em>Pull Request</em> con conflictos<a class="headerlink" href="#4-flujo-seguro-para-desbloquear-una-pull-request-con-conflictos" title="Permanent link">&para;</a></h4>
+<p>Cuando GitHub avisa de que una <em>Pull Request</em> tiene conflictos (<code>This branch has conflicts that must be resolved</code>), <strong>nunca intentes resolver código Java complejo directamente en la web de GitHub</strong> sin poder compilar. El flujo profesional desde IntelliJ IDEA es el siguiente:</p>
+<pre class="mermaid"><code>flowchart LR
+    A["1. En GitHub:&lt;br/&gt;PR bloqueada por conflicto"] --&gt; B["2. En IntelliJ (tu rama feature):&lt;br/&gt;Git ➔ Log ➔ Fetch All Remotes"]
+    B --&gt; C["3. Widget Git ➔ origin/main:&lt;br/&gt;Merge 'origin/main' into 'feature/...'"]
+    C --&gt; D["4. Ventana Conflicts ➔ Merge...&lt;br/&gt;Combinar cambios en 3-Way Merge"]
+    D --&gt; E["5. Compilar (Ctrl + F9) y probar&lt;br/&gt;que el código conjunto funciona"]
+    E --&gt; F["6. Commit (Ctrl + K) y Push (Ctrl + Shift + K)&lt;br/&gt;a origin/feature/..."]
+    F --&gt; G["7. En GitHub:&lt;br/&gt;La PR pasa a verde (Able to merge)"]</code></pre>
+<p>Observa la gran ventaja de este método: <strong>el conflicto se resuelve dentro de tu propia rama <code>feature/...</code></strong>, no en <code>main</code>. Puedes compilar (<code>Ctrl + F9</code>), ejecutar pruebas o pedir ayuda a tu compañero antes de subir la solución, manteniendo <code>main</code> completamente a salvo.</p>
+<hr />
+<h4 id="5-como-prevenir-conflictos-antes-de-que-aparezcan">5. Cómo prevenir conflictos antes de que aparezcan<a class="headerlink" href="#5-como-prevenir-conflictos-antes-de-que-aparezcan" title="Permanent link">&para;</a></h4>
+<p>La mejor resolución de conflictos es evitar los innecesarios mediante buena ingeniería:</p>
+<ol>
+<li><strong>Modularidad real (separar clases y responsabilidades).</strong> Si todo el equipo programa dentro de <code>Main.java</code>, habrá conflictos cada hora. Separad el modelo, las colecciones (<code>ArrayList</code>/<code>HashMap</code>), la lógica de negocio y la interfaz de consola en clases distintas.</li>
+<li><strong>PRs pequeñas y frecuentes.</strong> No acumules 4 días de código sin fusionar. Cuanto más tarda una rama en volver a <code>main</code>, más diverge del resto del equipo.</li>
+<li><strong>Sincronización antes de empezar (<code>Ctrl + T</code>).</strong> Nunca abras una nueva <code>feature/</code> sin actualizar <code>main</code>.</li>
+<li><strong>Comunicación en el Kanban.</strong> Si dos tareas del Sprint 5 tocan inevitablemente el mismo archivo (por ejemplo, registrar comandos o ítems en un mapa común), el <strong>Coordinador</strong> avisa en la <em>Daily</em> para coordinar el orden de fusión.</li>
+</ol>
+<hr />
+<h4 id="6-actividad-activa-interactiva-que-panel-gana-en-la-pizarra-10-minutos">6. Actividad activa interactiva: «¿Qué panel gana?» en la pizarra (10 minutos)<a class="headerlink" href="#6-actividad-activa-interactiva-que-panel-gana-en-la-pizarra-10-minutos" title="Permanent link">&para;</a></h4>
+<p>Se proyectan en la pizarra <strong>3 casos reales de conflicto</strong> adaptados a los proyectos de <strong>Aula Y</strong> y <strong>Aula L</strong>. Cada equipo dispone de <strong>6 minutos</strong> para decidir qué botones o edición usaría en el panel central <code>Result</code> del <em>3-Way Merge</em>, y en los últimos <strong>4 minutos</strong> salen los portavoces a justificar la solución:</p>
+<ul>
+<li><strong>Caso A (<em>Aventura conversacional</em> / <em>Simulador de físicas 2D</em> — Colisión de inserción en colección):</strong></li>
+<li><em>Panel izquierdo (<code>feature</code>):</em> <code>salas.put("cueva", new Sala("Cueva oscura"));</code> (o <code>cuerpos.add(new Cuerpo("Bola", 2.5));</code>)</li>
+<li><em>Panel derecho (<code>main</code>):</em> <code>salas.put("torre", new Sala("Torre norte"));</code> (o <code>cuerpos.add(new Cuerpo("Muro", 0.0));</code>)</li>
+<li><em>Pregunta:</em> ¿Sirve <code>Accept Left</code>? ¿Por qué? <span class="arithmatex">\(\rightarrow\)</span> <em>(Respuesta esperada: No, perderíamos la sala/cuerpo del compañero. Hay que pulsar <code>&gt;&gt;</code> y luego <code>&lt;&lt;</code> para conservar ambas líneas en <code>Result</code>).</em></li>
+<li><strong>Caso B (<em>Cotizador cloud</em> / <em>Motor de recomendación</em> — Colisión de lógica en el mismo método):</strong></li>
+<li><em>Panel izquierdo (<code>feature</code>):</em> Cambia <code>calcularCoste()</code> para aplicar un descuento del 10 % si <code>meses &gt;= 12</code>.</li>
+<li><em>Panel derecho (<code>main</code>):</em> Cambia el mismo <code>calcularCoste()</code> para validar con <code>IllegalArgumentException</code> si <code>meses &lt;= 0</code>.</li>
+<li><em>Pregunta:</em> Si aceptamos ambos bloques seguidos sin pensar, ¿qué pasa? <span class="arithmatex">\(\rightarrow\)</span> <em>(Respuesta esperada: Tendríamos dos métodos repetidos o retorno doble; hay que usar <code>&lt;&lt;</code> y <code>&gt;&gt;</code> combinando primero la validación de <code>main</code> y luego el cálculo con descuento de <code>feature</code> dentro de un único método limpio en <code>Result</code>).</em></li>
+<li><strong>Caso C (<em>Bóveda de contraseñas</em> — Firma vs Javadoc):</strong></li>
+<li><em>Panel izquierdo (<code>feature</code>):</em> Mantiene <code>public boolean validar(String pass)</code> y añade un Javadoc completo arriba.</li>
+<li><em>Panel derecho (<code>main</code>):</em> Renombra el parámetro a <code>public boolean validar(String claveUsuario)</code> sin Javadoc.</li>
+<li><em>Pregunta:</em> ¿Cómo quedarían ambos aportes unidos en <code>Result</code>? <span class="arithmatex">\(\rightarrow\)</span> <em>(Respuesta esperada: Conservar el Javadoc de la izquierda, actualizar <code>@param claveUsuario</code> manualmente en el panel central y tomar la firma renombrada de la derecha).</em></li>
+</ul>
+<hr />
+<h4 id="segunda-sesion-dojo-de-herramientas-y-katas_1">Segunda sesión: dojo de herramientas y katas<a class="headerlink" href="#segunda-sesion-dojo-de-herramientas-y-katas_1" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>Dinámica del dojo de entrenamiento:</strong></p>
+<ul>
+<li>La <strong>Kata 1 es obligatoria</strong> para todos los equipos: provoca un conflicto controlado real en un archivo Java compartido de vuestro proyecto, resuélvelo con el <strong>3-Way Merge</strong> de IntelliJ IDEA, verifica la compilación conjunta y desbloquea la <em>Pull Request</em> en GitHub.</li>
+<li>Las <strong>Katas 2 y 3 son optativas y de ampliación</strong>: entrenan el uso de <em>Apply Non-Conflicting Changes</em> en archivos largos y las herramientas de recuperación segura (<code>Abort Merge</code> y recuperación desde <em>Git Log</em>) si te equivocas durante una fusión.</li>
+</ul>
+<pre class="mermaid"><code>flowchart LR
+    P1["Pareja A y B:&lt;br/&gt;Editan misma línea en ramas distintas"] --&gt; P2["A fusiona PR #1 en main&lt;br/&gt;(PR #2 entra en conflicto)"]
+    P2 --&gt; P3["B en IntelliJ: Fetch&lt;br/&gt;Merge 'origin/main' into 'feature/B'"]
+    P3 --&gt; P4["3-Way Merge Tool&lt;br/&gt;(&gt;&gt; y &lt;&lt; en Result) + Apply"]
+    P4 --&gt; P5["Ctrl + F9 (Compilar)&lt;br/&gt;Ctrl + K / Ctrl + Shift + K"]
+    P5 --&gt; P6["GitHub: PR #2 en verde&lt;br/&gt;➔ Merge en main"]</code></pre>
+</blockquote>
+<hr />
+<h5 id="kata-1-obligatoria-cinturon-blanco-nivel-base-provocar-y-resolver-un-conflicto-real-con-3-way-merge">Kata 1 · Obligatoria (cinturón blanco / nivel base). Provocar y resolver un conflicto real con <em>3-Way Merge</em><a class="headerlink" href="#kata-1-obligatoria-cinturon-blanco-nivel-base-provocar-y-resolver-un-conflicto-real-con-3-way-merge" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Organización dentro del equipo:</strong></li>
+<li><strong>Equipos de 4 miembros (<code>Y-01</code>, <code>L-02</code>, <code>L-03</code>).</strong> Dividíos en <strong>2 parejas</strong> (por ejemplo: <em>Coordinador + Portavoz</em> en un archivo compartido y <em>Resp. material + Secretario</em> en otro archivo compartido, o dos turnos secuenciales en un mismo archivo).</li>
+<li><strong>Equipos de 3 miembros (<code>Y-02</code>, <code>Y-03</code>, <code>Y-04</code>, <code>L-01</code>, <code>L-04</code>).</strong> Trabajad en <strong>cadena de 3</strong> o <strong>pareja + revisor</strong> (<em>Miembro 1</em> y <em>Miembro 2</em> provocan el conflicto mientras <em>Miembro 3</em> actúa de observador/revisor; después <em>Miembro 3</em> repite el ciclo contra la nueva <code>main</code> para que nadie se quede sin resolver al menos un conflicto).</li>
+<li><strong>Archivo compartido sugerido por proyecto:</strong></li>
+<li><em>Aventura conversacional:</em> <code>GestorMapa.java</code> o método de carga inicial de salas/objetos (<code>HashMap</code>).</li>
+<li><em>Motor de recomendación:</em> <code>CatalogoContenidos.java</code> o método de alta en <code>ArrayList</code>/<code>HashMap</code>.</li>
+<li><em>Cotizador cloud:</em> <code>TarifarioCloud.java</code> o método de registro de servicios/regiones en <code>HashMap</code>.</li>
+<li><em>Bóveda de contraseñas:</em> <code>ValidadorCredenciales.java</code> o registro de reglas/categorías en <code>HashMap</code>.</li>
+<li><em>Simulador de físicas 2D:</em> <code>EscenaFisica.java</code> o método de inicialización de cuerpos/materiales.</li>
+<li><strong>Misión paso a paso:</strong></li>
+<li><strong>Base común:</strong> Todos los miembros sincronizan <code>main</code> en IntelliJ IDEA con <strong><code>Ctrl + T</code></strong>.</li>
+<li><strong>Ramas paralelas:</strong> Cread dos <em>Issues</em> en el Kanban (en <code>In Progress</code>) y abrid dos ramas desde <code>main</code>: <code>feature/conflicto-parte1</code> (Compañero A) y <code>feature/conflicto-parte2</code> (Compañero B).</li>
+<li><strong>Edición colisionante intencionada:</strong> En <strong>la misma línea exacta</strong> del método de carga inicial o registro del archivo elegido (por ejemplo, la línea donde se añade un primer elemento al <code>ArrayList</code> o <code>HashMap</code>), el Compañero A inserta un elemento/regla (ej. instancia AWS) y el Compañero B inserta otro distinto (ej. instancia Azure).</li>
+<li><strong>Commit y Push:</strong> Cada uno hace <strong>Commit (<code>Ctrl + K</code>)</strong> y <strong>Push (<code>Ctrl + Shift + K</code>)</strong> hacia su respectiva rama <code>origin/feature/...</code> y abre su <em>Pull Request</em> en GitHub (<code>Closes #N</code>).</li>
+<li><strong>Primera fusión:</strong> El Compañero A fusiona su PR en <code>main</code> (<strong>Merge pull request</strong>).</li>
+<li><strong>Detección del conflicto:</strong> El Compañero B recarga su PR en GitHub y comprueba el mensaje: <strong><code>This branch has conflicts that must be resolved</code></strong>.</li>
+<li><strong>Resolución visual en IntelliJ IDEA (en el portátil del Compañero B):</strong><ul>
+<li>Abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong> y pulsa <strong>Fetch All Remotes</strong> (flecha azul) para traer los cambios recientes de <code>origin/main</code>.</li>
+<li>Verifica en el widget de Git que estás en <strong><code>feature/conflicto-parte2</code></strong>.</li>
+<li>Haz clic en el widget de Git ➔ busca <strong><code>origin/main</code></strong> en <em>Remote</em> ➔ pulsa <strong>Merge 'origin/main' into 'feature/conflicto-parte2'</strong>.</li>
+<li>Aparece la ventana <strong>Conflicts</strong> ➔ selecciona el archivo rojo y pulsa <strong>Merge...</strong>.</li>
+<li>En la vista <strong>3-Way Merge</strong>, utiliza <strong><code>&gt;&gt;</code></strong> y <strong><code>&lt;&lt;</code></strong> para conservar <strong>ambos elementos</strong> en el panel central <code>Result</code>, limpia cualquier línea en blanco sobrante y pulsa <strong>Apply</strong>.</li>
+</ul>
+</li>
+<li><strong>Compilación y desbloqueo de la PR:</strong><ul>
+<li>Pulsa <strong><code>Ctrl + F9</code></strong> (<em>Build Project</em>) y ejecuta la clase de prueba o <code>Main</code> para comprobar que las dos aportaciones conviven sin errores.</li>
+<li>Pulsa <strong><code>Ctrl + K</code></strong> (IntelliJ ya prepara el mensaje de merge; añade si quieres una línea explicando qué se combinó) y luego <strong>Commit and Push (<code>Ctrl + Alt + K</code>)</strong> hacia <code>origin/feature/conflicto-parte2</code>.</li>
+<li>Vuelve a GitHub: comprueba que la PR del Compañero B ha cambiado automáticamente a <strong><code>Able to merge</code></strong> en verde, pide aprobación al revisor y fusiónala en <code>main</code> (moviendo la tarjeta a <code>Done</code> y sincronizando todos con <code>Ctrl + T</code>).</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h5 id="kata-2-optativa-cinturon-marron-nivel-avanzado-apply-non-conflicting-changes-en-conflictos-mixtos">Kata 2 · Optativa (cinturón marrón / nivel avanzado). <em>Apply Non-Conflicting Changes</em> en conflictos mixtos<a class="headerlink" href="#kata-2-optativa-cinturon-marron-nivel-avanzado-apply-non-conflicting-changes-en-conflictos-mixtos" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> agilizar la resolución en archivos largos diferenciando cambios seguros de colisiones reales.</li>
+<li><strong>Misión:</strong></li>
+<li>En un archivo Java con al menos 40 líneas, el Compañero A añade un <code>import</code> y un método auxiliar al final del archivo, mientras cambia una constante en la línea 10.</li>
+<li>El Compañero B cambia esa misma constante en la línea 10 con otro valor y añade un Javadoc en un método distinto (línea 25).</li>
+<li>Al abrir el <strong>3-Way Merge</strong> en IntelliJ IDEA, en lugar de ir flecha a flecha por todo el archivo, pulsa primero el botón superior <strong>Apply Non-Conflicting Changes</strong> (icono de flechas convergentes): observa cómo IntelliJ resuelve al instante el <code>import</code>, el método auxiliar y el Javadoc, dejándote únicamente la línea 10 en rojo para decidir el valor definitivo.</li>
+</ul>
+<hr />
+<h5 id="kata-3-optativa-cinturon-negro-hacker-azahartech-boton-de-panico-abort-merge-y-recuperacion-visual">Kata 3 · Optativa (cinturón negro / «hacker AzaharTech»). Botón de pánico: <em>Abort Merge</em> y recuperación visual<a class="headerlink" href="#kata-3-optativa-cinturon-negro-hacker-azahartech-boton-de-panico-abort-merge-y-recuperacion-visual" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> perder el miedo a equivocarse durante la resolución de un conflicto.</li>
+<li><strong>Misión:</strong></li>
+<li>Inicia una fusión conflictiva (<code>Merge 'origin/main' into ...</code>) y cierra la ventana <em>Conflicts</em> o resuelve mal el archivo a propósito (sin hacer todavía <code>Ctrl + K</code>).</li>
+<li>Observa en el widget de Git de IntelliJ el estado <strong><code>MERGING</code></strong> (en rojo o amarillo).</li>
+<li>Despliega el menú superior <strong>Git ➔ Abort Merge</strong> (o desde el widget de Git): comprueba cómo IntelliJ devuelve tu rama al estado exacto anterior al intento de fusión sin perder ni una sola línea de tu código original.</li>
+<li><em>Bonus de auditoría:</em> Abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong>, haz clic derecho sobre el commit de merge resuelto en la Kata 1 y selecciona <strong>Show Diff</strong> para inspeccionar cómo IntelliJ representa un <em>merge commit</em> con dos padres.</li>
+</ul>
+<hr />
+<h4 id="entregables-de-la-sesion_1">Entregables de la sesión<a class="headerlink" href="#entregables-de-la-sesion_1" title="Permanent link">&para;</a></h4>
+<p>Al finalizar el Día 27, cada equipo debe haber desbloqueado y fusionado la PR conflictiva en <code>main</code> y documentar la incidencia técnica en el <strong>Apartado 3</strong> de <strong><code>ed/docs/trabajo-equipo.md</code></strong>:</p>
+<pre class="mermaid"><code>flowchart TD
+    subgraph Entregable["Entregables del Día 27"]
+        E1["PR conflictiva resuelta en rama feature/ y fusionada en main (Able to merge)"]
+        E2["Proyecto compilando (Ctrl + F9) con ambas aportaciones integradas"]
+        E3["ed/docs/trabajo-equipo.md (Apartado 3: Registro de conflicto 3-Way Merge)"]
+        E4["Commit y Push visual (Ctrl + K / Ctrl + Shift + K)"]
+    end
+    E1 --&gt; E2 --&gt; E4
+    E3 --&gt; E4</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Elemento en el proyecto</th>
+<th style="text-align: left;">Contenido técnico aportado</th>
+<th style="text-align: left;">Operación gráfica en IntelliJ IDEA / GitHub</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Código en <code>main</code></strong></td>
+<td style="text-align: left;">Clases compartidas integradas tras resolver al menos un conflicto real sin pérdida de código de ningún miembro.</td>
+<td style="text-align: left;"><code>Fetch</code> ➔ <code>Merge 'origin/main' into ...</code> ➔ <strong>3-Way Merge</strong> ➔ <code>Ctrl + F9</code> ➔ <code>Ctrl + K</code> / <code>Push</code> ➔ PR Merge.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Tablero Kanban</strong></td>
+<td style="text-align: left;"><em>Issues</em> del Día 27 cerrados automáticamente en <strong><code>Done</code></strong> y ramas fusionadas eliminadas.</td>
+<td style="text-align: left;">Verificación en <strong>GitHub Projects</strong> + <strong>Delete branch</strong>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ed/docs/trabajo-equipo.md</code></strong></td>
+<td style="text-align: left;"><strong>Apartado 3.</strong> Ficha técnica del conflicto resuelto (archivo, ramas, criterio aplicado en <code>Result</code> y verificación).</td>
+<td style="text-align: left;">Edición coordinada por el <strong>Secretario</strong> ➔ <code>Ctrl + K</code> ➔ <strong>Commit and Push...</strong></td>
+</tr>
+</tbody>
+</table>
+<h5 id="plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-3">Plantilla a añadir en <code>ed/docs/trabajo-equipo.md</code> (Apartado 3):<a class="headerlink" href="#plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-3" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="gu">## Apartado 3: Resolución de conflictos de fusión con 3-Way Merge (Semana 14)</span>
+
+<span class="gu">### 1. Registro de conflictos resueltos</span>
+| ID PR afectada | Archivo en conflicto | Ramas implicadas | Causa del conflicto | Decisión tomada en el panel <span class="sb">`Result`</span> (3-Way Merge) | Verificado (<span class="sb">`Ctrl + F9`</span>) |
+| :---: | :--- | :--- | :--- | :--- | :---: |
+| <span class="sb">`#...`</span> | <span class="sb">`[Ej.: src/.../Gestor.java]`</span> | <span class="sb">`main`</span> vs <span class="sb">`feature/...`</span> | <span class="sb">`[Ej.: Dos inserciones en la misma línea del HashMap]`</span> | <span class="sb">`[Ej.: Combinados ambos bloques con &gt;&gt; y &lt;&lt; manteniendo orden]`</span> | <span class="sb">`[Sí / No]`</span> |
+| <span class="sb">`#...`</span> <span class="ge">*(si hubo 2.º conflicto)*</span> | <span class="sb">`[Archivo]`</span> | <span class="sb">`main`</span> vs <span class="sb">`feature/...`</span> | <span class="sb">`[Causa]`</span> | <span class="sb">`[Decisión]`</span> | <span class="sb">`[Sí / No]`</span> |
+
+<span class="gu">### 2. Medidas preventivas acordadas por el equipo para evitar colisiones</span>
+<span class="k">1.</span> <span class="sb">`[Ej.: Separar la lógica de validación en una clase independiente de Main.java]`</span>
+<span class="k">2.</span> <span class="sb">`[Ej.: Ejecutar Update Project (Ctrl + T) antes de crear cualquier rama nueva]`</span>
+<span class="k">3.</span> <span class="sb">`[Ej.: Avisar en la Daily cuando dos tarjetas toquen el mismo archivo]`</span>
+</code></pre></div>
+<h5 id="pasos-visuales-en-intellij-idea-para-subir-el-apartado-3">Pasos visuales en IntelliJ IDEA para subir el Apartado 3:<a class="headerlink" href="#pasos-visuales-en-intellij-idea-para-subir-el-apartado-3" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Desde <code>main</code> actualizada (<code>Ctrl + T</code>), crea <code>feature/docs-conflictos-d27</code>.</li>
+<li>El <strong>Secretario</strong> (con los datos aportados por quienes resolvieron el conflicto) añade el <strong>Apartado 3</strong> en <code>ed/docs/trabajo-equipo.md</code>.</li>
+<li>Pulsa <strong><code>Ctrl + K</code></strong>, escribe <code>docs(agile): documentada resolucion de conflictos con 3-way merge</code> y pulsa <strong>Commit and Push...</strong> (<code>Ctrl + Alt + K</code>).</li>
+<li>Abre la PR en GitHub, aprueba con el equipo y fusiona en <code>main</code>.</li>
+</ol>
+<hr />
+<h3 id="dia-28-1-sesion">Día 28 - 1 sesión<a class="headerlink" href="#dia-28-1-sesion" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Formato de sesión única (55 minutos):</strong> Cerramos la Semana 14 consolidando el trabajo sin sobresaltos: píldora teórica sobre <strong>Merge vs. Rebase</strong>, conflictos especiales y blindaje de <code>main</code> (<strong>20 min</strong>), taller práctico de mitad de sprint en equipo (<strong>30 min</strong>) y registro documental (<strong>5 min</strong>).</p>
+</blockquote>
+<hr />
+<h4 id="1-caso-guia-en-azahartech-por-que-me-ha-rechazado-el-push-5-min">1. Caso guía en AzaharTech: «¿Por qué me ha rechazado el Push?» (5 min)<a class="headerlink" href="#1-caso-guia-en-azahartech-por-que-me-ha-rechazado-el-push-5-min" title="Permanent link">&para;</a></h4>
+<p>Viernes de la segunda semana del Sprint 5 en <strong>AzaharTech</strong>. Los equipos de <strong>Aula Y</strong> y <strong>Aula L</strong> ya saben resolver conflictos de líneas con el <em>3-Way Merge</em> de IntelliJ IDEA, pero al trabajar a buen ritmo durante la semana aparecen dos incidentes nuevos muy habituales en los equipos reales:</p>
+<ol>
+<li><strong>Pau Ferrer</strong> quiere actualizar su rama <code>feature/exportar-pases</code> (que ya había subido a GitHub ayer) con los últimos cambios de <code>main</code>. Al hacer clic en <code>origin/main</code> en IntelliJ IDEA, en lugar de pulsar <em>Merge</em>, pulsa sin querer <strong><code>Rebase 'feature/exportar-pases' onto 'origin/main'</code></strong>. Cuando intenta hacer <em>Push</em> (<code>Ctrl + Shift + K</code>), GitHub le bloquea la subida con un aviso rojo: <strong><code>Push Rejected</code></strong>.</li>
+<li>Al mismo tiempo, otro compañero despistado olvida comprobar el widget de Git, escribe código estando en <strong><code>main</code></strong> y hace <em>Commit and Push</em> directo saltándose la <em>Pull Request</em>.</li>
+</ol>
+<p><strong>Laia Claramunt</strong> reúne a los equipos para resolver ambos problemas de raíz:</p>
+<blockquote>
+<p><em>«Hoy vamos a cerrar la semana poniendo un cinturón de seguridad al repositorio. Veréis en un minuto por qué <strong>Merge</strong> y <strong>Rebase</strong> no hacen lo mismo en IntelliJ, cómo evitar que un compañero empuje código directo a <code>main</code> por accidente y haremos un chequeo de mitad de Sprint 5 en vuestros tableros Kanban para asegurar que llegáis a la Semana 15 con el trabajo repartido y compilando».</em></p>
+</blockquote>
+<hr />
+<h4 id="2-pildora-teorica-merge-vs-rebase-conflictos-especiales-y-blindaje-de-main-15-min">2. Píldora teórica: Merge vs. Rebase, conflictos especiales y blindaje de <code>main</code> (15 min)<a class="headerlink" href="#2-pildora-teorica-merge-vs-rebase-conflictos-especiales-y-blindaje-de-main-15-min" title="Permanent link">&para;</a></h4>
+<h5 id="21-merge-vs-rebase-en-el-menu-de-intellij-idea">2.1. <em>Merge</em> vs. <em>Rebase</em> en el menú de IntelliJ IDEA<a class="headerlink" href="#21-merge-vs-rebase-en-el-menu-de-intellij-idea" title="Permanent link">&para;</a></h5>
+<p>Cuando haces clic derecho o seleccionas <code>origin/main</code> en el widget de Git de IntelliJ IDEA estando en tu rama <code>feature/...</code>, aparecen dos opciones muy parecidas. Elegir mal cuando la rama ya está en GitHub provoca el error <code>Push Rejected</code>:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Criterio</th>
+<th style="text-align: left;"><code>Merge 'origin/main' into 'feature/...'</code></th>
+<th style="text-align: left;"><code>Rebase 'feature/...' onto 'origin/main'</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Qué hace en el historial</strong></td>
+<td style="text-align: left;">Crea un nuevo <em>merge commit</em> que une <code>origin/main</code> y tu rama manteniendo la historia real.</td>
+<td style="text-align: left;">Desengancha tus commits y los «re-escribe» uno a uno encima del último commit de <code>main</code> (historia lineal).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>¿Cambia tus commits previos?</strong></td>
+<td style="text-align: left;"><strong>No.</strong> Respeta todos los commits que ya subiste a GitHub.</td>
+<td style="text-align: left;"><strong>Sí.</strong> Genera commits nuevos con distinto identificador (hash).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Si la rama YA está en <code>origin</code></strong></td>
+<td style="text-align: left;"><strong>100 % seguro.</strong> El siguiente <code>Push</code> (<code>Ctrl + Shift + K</code>) entra limpio.</td>
+<td style="text-align: left;"><strong>Peligroso.</strong> GitHub rechaza el <em>Push</em> normal (<code>Push Rejected</code>) porque tu historial local diverge del remoto.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Regla en AzaharTech</strong></td>
+<td style="text-align: left;"><strong>Usar siempre</strong> cuando la rama ya se haya subido a GitHub o la compartas con otro compañero.</td>
+<td style="text-align: left;">Reservar <strong>solo</strong> para actualizar commits locales <em>antes</em> de haber hecho el primer <em>Push</em> a GitHub.</td>
+</tr>
+</tbody>
+</table>
+<pre class="mermaid"><code>gitGraph
+   commit id: "Base"
+   branch "feature/A (Merge)"
+   checkout main
+   commit id: "Cambio compañero"
+   checkout "feature/A (Merge)"
+   commit id: "Mi commit"
+   merge main id: "Merge seguro (Push normal)"</code></pre>
+<blockquote>
+<p><strong>¿Qué hacer si pulsaste <em>Rebase</em> por error y GitHub te da <code>Push Rejected</code>?</strong>
+Nunca pulses <em>Force Push</em> sobre una rama compartida con otros compañeros sin avisar. Si aún estás resolviendo el rebase, usa <strong>Git ➔ Abort Rebase</strong>; si el rebase terminó en tu rama personal (<code>feature/...</code> donde solo trabajas tú) y el historial remoto quedó desfasado, verifica en <strong>Git ➔ Log</strong> que no pierdes ningún commit y coordínate antes de re-subir o crear una rama nueva limpia.</p>
+</blockquote>
+<h5 id="22-conflictos-especiales-archivos-movidos-modifydelete-y-archivos-basura">2.2. Conflictos especiales: archivos movidos (<code>Modify/Delete</code>) y archivos basura<a class="headerlink" href="#22-conflictos-especiales-archivos-movidos-modifydelete-y-archivos-basura" title="Permanent link">&para;</a></h5>
+<p>Además de chocar en la misma línea de Java, existen otros dos conflictos típicos en equipos de 3 y 4 personas:</p>
+<ol>
+<li><strong>Conflicto <code>Modify / Delete</code> (renombrar o mover clases):</strong> Si el <strong>Responsable material</strong> o un compañero mueve una clase de paquete en IntelliJ (<strong>Refactor ➔ Move</strong>) mientras tú editabas ese mismo archivo en otra rama, Git detectará un conflicto entre «archivo borrado/movido en <code>main</code>» y «archivo modificado en <code>feature</code>».</li>
+<li><em>Solución:</em> Comunicadlo en la <em>Daily</em> antes de reorganizar carpetas y fusionad primero las PRs abiertas antes de mover paquetes.</li>
+<li><strong>Conflictos basura en <code>.idea/</code> o <code>target/</code>:</strong> Si dos compañeros suben archivos de configuración local de IntelliJ (<code>workspace.xml</code>) o compilados (<code>target/</code>), habrá conflictos constantes sin relación con Java.</li>
+<li><em>Solución:</em> Verificar que <code>.gitignore</code> excluye <code>.idea/</code>, <code>*.iml</code> y <code>target/</code> desde el inicio.</li>
+</ol>
+<h5 id="23-blindaje-de-la-rama-main-en-github">2.3. Blindaje de la rama <code>main</code> en GitHub<a class="headerlink" href="#23-blindaje-de-la-rama-main-en-github" title="Permanent link">&para;</a></h5>
+<p>Para que ningún descuido permita un <em>Commit and Push</em> directo sobre <code>main</code>, los equipos configuran la protección de rama en GitHub:</p>
+<ul>
+<li><strong>Ruta en GitHub:</strong> <strong>Settings ➔ Rules ➔ Rulesets</strong> (o <strong>Settings ➔ Branches ➔ Add branch protection rule</strong>).</li>
+<li><strong>Regla recomendada:</strong> Aplicar sobre la rama por defecto (<code>main</code>) y activar <strong><code>Require a pull request before merging</code></strong> (con al menos <strong>1 aprobación</strong> si el plan del repositorio lo permite).</li>
+</ul>
+<blockquote>
+<p><strong>Nota sobre repositorios privados en GitHub Free:</strong> En repositorios públicos (o con GitHub Education/Pro), GitHub bloquea el push directo a <code>main</code> automáticamente. Si vuestro repositorio es privado bajo el plan gratuito estándar y la opción aparece bloqueada por licencia, dejad el <strong>acuerdo explícito del equipo</strong> en el tablero y revisad en <strong>Git ➔ Log</strong> al final de cada sesión que no existen commits directos sin PR.</p>
+</blockquote>
+<hr />
+<h4 id="3-taller-practico-guiado-blindaje-integracion-de-mitad-de-sprint-5-y-control-de-ritmo-30-min">3. Taller práctico guiado: blindaje, integración de mitad de Sprint 5 y control de ritmo (30 min)<a class="headerlink" href="#3-taller-practico-guiado-blindaje-integracion-de-mitad-de-sprint-5-y-control-de-ritmo-30-min" title="Permanent link">&para;</a></h4>
+<p>Trabajad en vuestros equipos reales de <strong>Aula Y</strong> (<code>Y-01</code>..<code>Y-04</code>) y <strong>Aula L</strong> (<code>L-01</code>..<code>L-04</code>) completando tres bloques rápidos:</p>
+<h5 id="bloque-1-blindaje-de-main-e-higiene-del-repositorio-8-min">Bloque 1 · Blindaje de <code>main</code> e higiene del repositorio (8 min)<a class="headerlink" href="#bloque-1-blindaje-de-main-e-higiene-del-repositorio-8-min" title="Permanent link">&para;</a></h5>
+<ol>
+<li>El <strong>Responsable material</strong> (en <code>Y-01</code>, <code>L-02</code>, <code>L-03</code>) o el <strong>Coordinador</strong> (en los equipos de 3 miembros) entra en <strong>Settings ➔ Branches / Rulesets</strong> en GitHub para activar la protección de <code>main</code> mediante <em>Pull Request</em> (o verifica la disponibilidad según visibilidad del repo).</li>
+<li>En IntelliJ IDEA, todos revisan el panel <strong>Commit (<code>Ctrl + K</code>)</strong> y la vista de archivos del repositorio en GitHub para confirmar que no hay ficheros de <code>target/</code>, <code>.class</code> o <code>.idea/workspace.xml</code> subidos por error.</li>
+</ol>
+<h5 id="bloque-2-avance-del-sprint-5-con-sincronizacion-por-merge-15-min">Bloque 2 · Avance del Sprint 5 con sincronización por <em>Merge</em> (15 min)<a class="headerlink" href="#bloque-2-avance-del-sprint-5-con-sincronizacion-por-merge-15-min" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Cada miembro sincroniza <strong><code>main</code></strong> con <strong><code>Ctrl + T</code></strong>, toma su siguiente <em>Issue</em> del <strong>Sprint 5</strong> en <strong><code>To Do</code></strong> (alineado con <code>ArrayList</code>, <code>HashMap</code> o expresiones regulares de su proyecto: <em>Aventura conversacional</em>, <em>Motor de recomendación</em>, <em>Cotizador cloud</em>, <em>Bóveda de contraseñas</em> o <em>Simulador de físicas 2D</em>) y lo mueve a <strong><code>In Progress</code></strong>.</li>
+<li>Abre una rama <code>feature/...</code> limpia y realiza un avance funcional verificable (por ejemplo, un método de búsqueda, filtrado o validación).</li>
+<li>Mientras trabajáis, si un compañero fusiona una PR en <code>main</code>, actualizad vuestra rama abierta usando <strong>únicamente <code>Merge 'origin/main' into 'feature/...'</code></strong> (nunca <em>Rebase</em>), compilad con <strong><code>Ctrl + F9</code></strong> y confirmad en <strong>Git ➔ Log (<code>Alt + 9</code>)</strong> que el grafo permanece limpio y sin errores.</li>
+</ol>
+<h5 id="bloque-3-chequeo-de-mitad-de-sprint-mid-sprint-check-7-min">Bloque 3 · Chequeo de mitad de Sprint (<em>Mid-Sprint Check</em>, 7 min)<a class="headerlink" href="#bloque-3-chequeo-de-mitad-de-sprint-mid-sprint-check-7-min" title="Permanent link">&para;</a></h5>
+<p>Moderados por el <strong>Coordinador</strong> y con el <strong>Portavoz</strong> anotando conclusiones:
+1. Abrid el tablero en <strong>GitHub Projects</strong> y contad los <strong>Story Points en <code>Done</code></strong> frente a los pendientes en <strong><code>To Do</code> / <code>In Progress</code></strong>.
+2. Comprobad si algún miembro tiene más de 1 tarjeta en <code>In Progress</code> (violación de WIP) o si una tarea de <code>5 SP</code> necesita dividirse para poder cerrarse en la <strong>Semana 15</strong>.</p>
+<hr />
+<h4 id="4-cierre-y-entregable-de-la-sesion-5-min_1">4. Cierre y entregable de la sesión (5 min)<a class="headerlink" href="#4-cierre-y-entregable-de-la-sesion-5-min_1" title="Permanent link">&para;</a></h4>
+<p>El <strong>Secretario</strong> registra el cierre de la Semana 14 añadiendo el <strong>Apartado 4</strong> a <strong><code>ed/docs/trabajo-equipo.md</code></strong> (siguiendo el flujo habitual: <code>Ctrl + T</code> en <code>main</code> ➔ rama <code>feature/docs-cierre-s14</code> ➔ PR rápida).</p>
+<h5 id="plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-4">Plantilla a añadir en <code>ed/docs/trabajo-equipo.md</code> (Apartado 4):<a class="headerlink" href="#plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-4" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="gu">## Apartado 4: Blindaje de main, política Merge vs. Rebase y balance de mitad de Sprint 5</span>
+
+<span class="gu">### 1. Higiene y protección del repositorio</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Estado de protección de `main` en GitHub:**</span> <span class="sb">`[Activada regla Require PR / Acuerdo estricto en repo privado Free]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Verificación de `.gitignore`:**</span> <span class="sb">`[Comprobado: sin archivos target/, .class ni .idea/ rastreados]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Política acordada para actualizar ramas publicadas:**</span> Uso obligatorio de <span class="sb">`Merge 'origin/main' into 'feature/...'`</span> (prohibido <span class="ge">*Rebase*</span> sobre ramas ya subidas a <span class="sb">`origin`</span>).
+
+<span class="gu">### 2. Balance de mitad de Sprint 5 (fin de Semana 14)</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Story Points totales comprometidos en Sprint 5:**</span> <span class="sb">`[Ej.: 18 SP]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Story Points completados en `Done` hasta hoy:**</span> <span class="sb">`[Ej.: 9 SP]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Story Points en curso / pendientes para Semana 15:**</span> <span class="sb">`[Ej.: 9 SP]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Ajustes de reparto o re-priorización:**</span> <span class="sb">`[Ej.: Dividida tarea #5 de 5 SP en dos subtareas para agilizar revisión en Semana 15]`</span>
+</code></pre></div>
+<h5 id="subida-visual-en-intellij-idea">Subida visual en IntelliJ IDEA:<a class="headerlink" href="#subida-visual-en-intellij-idea" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Desde <code>main</code> actualizada (<code>Ctrl + T</code>), crea <code>feature/docs-cierre-s14</code>.</li>
+<li>Añade el <strong>Apartado 4</strong> en <code>ed/docs/trabajo-equipo.md</code>.</li>
+<li>Pulsa <strong><code>Ctrl + K</code></strong>, escribe <code>docs(agile): politica merge-rebase, proteccion main y balance s14</code> y pulsa <strong>Commit and Push...</strong> (<code>Ctrl + Alt + K</code>).</li>
+<li>Abre la PR en GitHub, aprueba con un compañero y fusiona en <code>main</code>.</li>
+</ol>
+<blockquote>
+<p><strong>Avance para la Semana 15:</strong> En la última semana del Sprint 5 integraremos las funcionalidades finales del sprint, realizaremos la <strong>Sprint Review</strong> (demostración funcional), la <strong>Sprint Retrospective</strong> (métrica real de Story Points quemados), etiquetaremos la versión del equipo (<code>tag v0.5.0</code>) y cerraremos la memoria del sprint.</p>
+</blockquote>
+<hr />
+<h2 id="semana-15-revision-y-cierre">Semana 15. Revisión y cierre<a class="headerlink" href="#semana-15-revision-y-cierre" title="Permanent link">&para;</a></h2>
+<hr />
+<h3 id="dia-29-2-sesiones">Día 29 - 2 sesiones<a class="headerlink" href="#dia-29-2-sesiones" title="Permanent link">&para;</a></h3>
+<hr />
+<h4 id="primera-sesion-teoria-cerrar-un-sprint-como-equipo-profesional-definition-of-done-metricas-agiles-retrospectiva-y-versionado-v050">Primera sesión: teoría. Cerrar un sprint como equipo profesional: Definition of Done, métricas ágiles, Retrospectiva y versionado (<code>v0.5.0</code>)<a class="headerlink" href="#primera-sesion-teoria-cerrar-un-sprint-como-equipo-profesional-definition-of-done-metricas-agiles-retrospectiva-y-versionado-v050" title="Permanent link">&para;</a></h4>
+<h4 id="1-caso-guia-en-azahartech_2">1. Caso guía en AzaharTech<a class="headerlink" href="#1-caso-guia-en-azahartech_2" title="Permanent link">&para;</a></h4>
+<p>Miércoles de la última semana del Sprint 5 en <strong>AzaharTech</strong>. En apenas unos días termina enero y los <strong>8 equipos</strong> de <strong>Aula Y</strong> y <strong>Aula L</strong> deben entregar su primer incremento funcional construido en equipo.</p>
+<p>En la sala de reuniones, <strong>Pau Ferrer</strong> entra entusiasmado: <em>«¡Laia, hemos acabado el Sprint 5! Todas nuestras clases del control QR ya están en Git»</em>. <strong>Laia Claramunt</strong> abre el repositorio de prueba del <strong>IES El Caminàs</strong> y encuentra dos <em>Pull Requests</em> todavía sin revisar, un <code>Main.java</code> que ni siquiera imprime los resultados de las nuevas colecciones <code>HashMap</code>, y un <code>README.md</code> que sigue describiendo el prototipo individual del mes de diciembre.</p>
+<p>Laia frena la celebración con calma:</p>
+<blockquote>
+<p><em>«Tener código escrito en ramas sueltas no significa haber terminado el sprint. En Scrum, una tarea solo cuenta como <strong>Done</strong> cuando cumple la <strong>Definition of Done</strong> acordada por el equipo y el producto resultante en <code>main</code> se puede ejecutar delante del cliente.</em></p>
+<p><em>Hoy aprenderéis a medir la <strong>velocidad real</strong> de vuestro equipo (adaptada a equipos de 3 y de 4 personas), a conducir una <strong>Sprint Retrospective</strong> útil para mejorar en el Sprint 6 y a congelar vuestro primer hito grupal con <strong>versionado semántico (<code>v0.5.0</code>)</strong> y **GitHub Releases»</em>.</p>
+</blockquote>
+<hr />
+<h4 id="2-definition-of-done-dod-el-filtro-de-calidad-antes-de-cerrar">2. <em>Definition of Done (DoD)</em>: el filtro de calidad antes de cerrar<a class="headerlink" href="#2-definition-of-done-dod-el-filtro-de-calidad-antes-de-cerrar" title="Permanent link">&para;</a></h4>
+<p>En el trabajo individual de diciembre bastaba con que «en mi portátil funcionara». En un equipo de 3 o 4 personas, para evitar entregar software roto el último día, toda tarjeta que pase a la columna <strong><code>Done</code></strong> debe superar la <strong>Definition of Done (DoD)</strong> común del equipo:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Criterio DoD de AzaharTech</th>
+<th style="text-align: left;">Qué verifica</th>
+<th style="text-align: left;">Quién lo vigila especialmente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>1. Integrada en <code>main</code> vía PR</strong></td>
+<td style="text-align: left;">La rama <code>feature/...</code> pasó por <em>Pull Request</em> aprobada por un compañero (sin push directo).</td>
+<td style="text-align: left;"><strong>Portavoz</strong> / Revisor asignado</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>2. Cero conflictos y compilación limpia</strong></td>
+<td style="text-align: left;">Tras sincronizar (<code>Ctrl + T</code>), <code>main</code> compila (<code>Ctrl + F9</code>) y se ejecuta sin excepciones no controladas.</td>
+<td style="text-align: left;">Todo el equipo</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>3. Código limpio y documentado</strong></td>
+<td style="text-align: left;">Clases nuevas con Javadoc básico, sin archivos basura (<code>.idea/</code>, <code>.class</code>) y ramas obsoletas borradas.</td>
+<td style="text-align: left;"><strong>Responsable material</strong> <em>(o Coordinador)</em></td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>4. Trazabilidad y memoria al día</strong></td>
+<td style="text-align: left;"><em>Issue</em> cerrado (<code>Closes #N</code>) y reflejado en <code>ed/docs/trabajo-equipo.md</code> y <code>README.md</code>.</td>
+<td style="text-align: left;"><strong>Secretario</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="3-metricas-de-cierre-velocidad-del-equipo-y-grafico-burndown">3. Métricas de cierre: Velocidad del equipo y gráfico <em>Burndown</em><a class="headerlink" href="#3-metricas-de-cierre-velocidad-del-equipo-y-grafico-burndown" title="Permanent link">&para;</a></h4>
+<p>Al terminar el Sprint 5 medimos cuántos <strong>Story Points (SP)</strong> ha completado realmente el equipo. Esta métrica no sirve para «poner notas entre compañeros», sino para <strong>planificar con realismo el Sprint 6</strong>:</p>
+<div class="arithmatex">\[\text{Velocidad del equipo (Sprint 5)} = \sum \text{Story Points de los Issues en \text{Done}}\]</div>
+<ul>
+<li><strong>Importante en nuestras aulas (3 vs. 4 miembros):</strong> Un equipo de <strong>4 miembros</strong> (<code>Y-01</code>, <code>L-02</code>, <code>L-03</code>) tendrá normalmente una velocidad total mayor que un equipo de <strong>3 miembros</strong> (<code>Y-02</code>, <code>Y-03</code>, <code>Y-04</code>, <code>L-01</code>, <code>L-04</code>). Nunca se compara la velocidad absoluta entre equipos de distinto tamaño; cada equipo compara su propia velocidad respecto a lo que comprometió al inicio del sprint.</li>
+</ul>
+<h5 id="como-leer-un-grafico-burndown-del-sprint">Cómo leer un gráfico <em>Burndown</em> del sprint<a class="headerlink" href="#como-leer-un-grafico-burndown-del-sprint" title="Permanent link">&para;</a></h5>
+<p>El <strong>Burndown Chart</strong> muestra cuántos Story Points quedan pendientes (<code>To Do + In Progress + In Review</code>) día a día desde el inicio hasta el cierre del sprint:</p>
+<pre class="mermaid"><code>flowchart LR
+    A["Inicio Sprint 5&lt;br/&gt;(Ej.: 18 SP pendientes)"] --&gt; B["Semana 13&lt;br/&gt;(Primeras PRs ➔ 12 SP)"]
+    B --&gt; C["Semana 14&lt;br/&gt;(Conflictos resueltos ➔ 6 SP)"]
+    C --&gt; D["Semana 15&lt;br/&gt;(Cierre y tag v0.5.0 ➔ 0 SP)"]</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Patrón en el <em>Burndown</em></th>
+<th style="text-align: left;">Qué ha ocurrido en el equipo</th>
+<th style="text-align: left;">Diagnóstico para el Sprint 6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Escalera descendente suave</strong></td>
+<td style="text-align: left;">El equipo ha integrado PRs pequeñas cada 2–3 días.</td>
+<td style="text-align: left;">Ritmo sano y sostenible. Mantener estimación.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Meseta plana y caída brusca al final</strong></td>
+<td style="text-align: left;">Se acumularon ramas sin fusionar hasta el último día (alto riesgo de conflictos masivos).</td>
+<td style="text-align: left;">Reducir el tamaño de las tareas y aplicar <em>Code Review</em> antes.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sobran puntos sin cerrar (<code>&gt; 0 SP</code>)</strong></td>
+<td style="text-align: left;">Se subestimó la complejidad o hubo bloqueos sin resolver a tiempo.</td>
+<td style="text-align: left;">Comprometer menos SP totales al arrancar el Sprint 6.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h4 id="4-sprint-review-y-sprint-retrospective-que-pasa-al-terminar-el-sprint">4. <em>Sprint Review</em> y <em>Sprint Retrospective</em>: qué pasa al terminar el sprint<a class="headerlink" href="#4-sprint-review-y-sprint-retrospective-que-pasa-al-terminar-el-sprint" title="Permanent link">&para;</a></h4>
+<p>Al final de cada sprint Scrum celebra dos ceremonias complementarias con objetivos muy distintos:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Ceremonia</th>
+<th style="text-align: left;">Foco principal</th>
+<th style="text-align: left;">Quién participa</th>
+<th style="text-align: left;">Resultado esperado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Sprint Review</strong> <em>(Revisión del producto)</em></td>
+<td style="text-align: left;">El <strong>software construido</strong> (<code>qué</code> se ha hecho).</td>
+<td style="text-align: left;">Todo el equipo + cliente/docente (lidera la demo el <strong>Portavoz</strong>).</td>
+<td style="text-align: left;">Demostración en vivo del programa ejecutándose desde <code>main</code> (nada de enseñar solo diapositivas).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Sprint Retrospective</strong> <em>(Mejora del proceso)</em></td>
+<td style="text-align: left;">La <strong>forma de trabajar</strong> (<code>cómo</code> hemos colaborado).</td>
+<td style="text-align: left;">Solo el equipo interno (modera el <strong>Coordinador</strong>, anota el <strong>Secretario</strong>).</td>
+<td style="text-align: left;">Plan de mejora concreto para el Sprint 6 sin buscar culpables personales.</td>
+</tr>
+</tbody>
+</table>
+<h5 id="dinamica-simple-de-retrospectiva-start-stop-continue">Dinámica simple de Retrospectiva: <em>Start · Stop · Continue</em><a class="headerlink" href="#dinamica-simple-de-retrospectiva-start-stop-continue" title="Permanent link">&para;</a></h5>
+<ol>
+<li><strong>Start (Empezar a hacer):</strong> Qué hábito nuevo adoptaremos en el Sprint 6 (ej. <em>«hacer Fetch cada mañana antes de tocar código»</em>).</li>
+<li><strong>Stop (Dejar de hacer):</strong> Qué práctica nos generó fricción o conflictos (ej. <em>«dejar PRs abiertas más de tres días»</em>).</li>
+<li><strong>Continue (Seguir haciendo):</strong> Qué funcionó muy bien en el equipo (ej. <em>«los comentarios constructivos en Code Review»</em>).</li>
+</ol>
+<hr />
+<h4 id="5-versionado-semantico-semver-y-etiquetado-v050-en-equipo">5. Versionado semántico (<code>SemVer</code>) y etiquetado <code>v0.5.0</code> en equipo<a class="headerlink" href="#5-versionado-semantico-semver-y-etiquetado-v050-en-equipo" title="Permanent link">&para;</a></h4>
+<p>En el <strong>Sprint 4</strong> etiquetasteis vuestro prototipo individual como <strong><code>v0.1.0</code></strong>. Ahora que el equipo completo ha integrado su primer incremento colaborativo en <code>main</code>, toca congelar un punto estable mediante <strong>Versionado Semántico (<code>MAJOR.MINOR.PATCH</code>)</strong>:</p>
+<div class="arithmatex">\[\underbrace{0}_{\text{MAJOR}}.\underbrace{5}_{\text{MINOR}}.\underbrace{0}_{\text{PATCH}}\]</div>
+<ul>
+<li><strong><code>MAJOR = 0</code>:</strong> Producto todavía en fase de desarrollo inicial previo a entrega final de curso (<code>1.0.0</code>).</li>
+<li><strong><code>MINOR = 5</code>:</strong> Incremento funcional significativo correspondiente al <strong>Sprint 5</strong> (colecciones dinámicas y arquitectura grupal).</li>
+<li><strong><code>PATCH = 0</code>:</strong> Primera compilación estable etiquetada de esta versión (si tras la demo hubiera que corregir un bug menor, pasaríamos a <code>v0.5.1</code>).</li>
+</ul>
+<h5 id="como-crear-y-publicar-un-tag-desde-intellij-idea-sin-consola">Cómo crear y publicar un Tag desde IntelliJ IDEA (sin consola)<a class="headerlink" href="#como-crear-y-publicar-un-tag-desde-intellij-idea-sin-consola" title="Permanent link">&para;</a></h5>
+<ol>
+<li>Todos sincronizan <strong><code>main</code></strong> (<code>Ctrl + T</code>) y comprueban que el código compila y ejecuta.</li>
+<li>Un único responsable designado (<strong>Responsable material</strong> en equipos de 4; <strong>Coordinador</strong> en equipos de 3) abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong>, hace clic derecho sobre el <strong>último commit de <code>main</code></strong> y selecciona <strong>New Tag...</strong> <span class="arithmatex">\(\rightarrow\)</span> escribe <strong><code>v0.5.0</code></strong> (alternativamente, menú superior <strong>Git ➔ New Tag...</strong>).</li>
+<li>Abre <strong>Git ➔ Push... (<code>Ctrl + Shift + K</code>)</strong>, marca en la parte inferior la casilla <strong><code>Push Tags</code></strong> (<code>Current Branch</code> o <code>All</code>) y pulsa <strong>Push</strong>.</li>
+</ol>
+<hr />
+<h4 id="6-actividad-activa-interactiva-auditoria-dod-y-mini-retrospectiva-10-minutos">6. Actividad activa interactiva: «Auditoría DoD y Mini-Retrospectiva» (10 minutos)<a class="headerlink" href="#6-actividad-activa-interactiva-auditoria-dod-y-mini-retrospectiva-10-minutos" title="Permanent link">&para;</a></h4>
+<p>Durante <strong>10 minutos</strong>, los <strong>4 equipos del aula</strong> trabajan con su tablero en <strong>GitHub Projects</strong>:</p>
+<ol>
+<li><strong>Auditoría rápida DoD (5 min):</strong> Revisad qué tarjetas están todavía en <code>To Do</code> o <code>In Progress</code>. Decidid cuáles podéis cerrar hoy en la segunda sesión y cuáles deben moverse al inicio del Sprint 6 (ninguna tarjeta a medias entra en <code>Done</code>).</li>
+<li><strong>Pizarra Start / Stop / Continue (5 min):</strong> Cada equipo redacta en una hoja o nota <strong>1 punto de Start, 1 de Stop y 1 de Continue</strong> sobre cómo vivió el paso al trabajo en equipo y los conflictos de fusión. El <strong>Portavoz</strong> de cada equipo comparte en voz alta su acción <strong>Start</strong> más útil para todo el aula.</li>
+</ol>
+<hr />
+<h4 id="segunda-sesion-dojo-de-herramientas-y-katas_2">Segunda sesión: dojo de herramientas y katas<a class="headerlink" href="#segunda-sesion-dojo-de-herramientas-y-katas_2" title="Permanent link">&para;</a></h4>
+<blockquote>
+<p><strong>Dinámica del dojo de entrenamiento:</strong></p>
+<ul>
+<li>La <strong>Kata 1 es obligatoria</strong> para todos los equipos: cierra las últimas <em>Pull Requests</em> del Sprint 5 en <code>main</code>, actualiza el <code>README.md</code> grupal, valida que el incremento compila unido y publica el <strong><code>tag v0.5.0</code></strong> desde IntelliJ IDEA.</li>
+<li>Las <strong>Katas 2 y 3 son optativas y de ampliación</strong>: publican una <strong>GitHub Release</strong> oficial con notas de versión y realizan una auditoría completa de contribuciones en el repositorio del equipo.</li>
+</ul>
+<pre class="mermaid"><code>flowchart LR
+    K1["Últimas PRs del Sprint 5&lt;br/&gt;➔ Merge en main"] --&gt; K2["Todos: Ctrl + T en main&lt;br/&gt;+ Ctrl + F9 + Ejecutar demo"]
+    K2 --&gt; K3["Actualizar README.md&lt;br/&gt;y trabajo-equipo.md (Ap. 5)"]
+    K3 --&gt; K4["IntelliJ: New Tag v0.5.0&lt;br/&gt;+ Push (Push Tags marcado)"]
+    K4 --&gt; K5["GitHub Release v0.5.0&lt;br/&gt;(Optativa)"]</code></pre>
+</blockquote>
+<hr />
+<h5 id="kata-1-obligatoria-cinturon-blanco-nivel-base-cierre-tecnico-en-main-y-publicacion-del-tag-v050">Kata 1 · Obligatoria (cinturón blanco / nivel base). Cierre técnico en <code>main</code> y publicación del tag <code>v0.5.0</code><a class="headerlink" href="#kata-1-obligatoria-cinturon-blanco-nivel-base-cierre-tecnico-en-main-y-publicacion-del-tag-v050" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> dejar la rama <code>main</code> de vuestro proyecto (<em>Aventura conversacional</em>, <em>Motor de recomendación</em>, <em>Cotizador cloud</em>, <em>Bóveda de contraseñas</em> o <em>Simulador de físicas 2D</em>) en estado <strong>potencialmente entregable</strong> para la <em>Sprint Review</em> del Día 30 y etiquetada como <strong><code>v0.5.0</code></strong>.</li>
+<li><strong>Misión en equipo:</strong></li>
+<li><strong>Integración de últimos avances:</strong> Quienes tengan ramas <code>feature/...</code> listas del Sprint 5 realizan la actualización con <code>Merge 'origin/main' into 'feature/...'</code>, resuelven cualquier conflicto con <em>3-Way Merge</em>, abren/revisan su PR y la fusionan en <code>main</code> (moviendo las tarjetas a <strong><code>Done</code></strong> y borrando las ramas sobrantes).</li>
+<li><strong>Actualización del <code>README.md</code> del proyecto:</strong> En una rama corta (<code>feature/docs-readme-v05</code>), actualizad el <code>README.md</code> de la raíz del repositorio incluyendo:<ul>
+<li>Nombre del proyecto, aula y número de equipo (<code>Aula Y / L - Equipo 0X</code>).</li>
+<li>Integrantes del equipo y su rol oficial.</li>
+<li>Funcionalidades incluidas en la versión <strong><code>v0.5.0</code></strong> y cómo ejecutar la clase principal.</li>
+<li>Fusionad esta rama por PR en <code>main</code>.</li>
+</ul>
+</li>
+<li><strong>Sincronización y prueba de humo en todos los portátiles:</strong> Todos los miembros cambian a <strong><code>main</code></strong>, pulsan <strong><code>Ctrl + T</code></strong>, ejecutan <strong>Build Project (<code>Ctrl + F9</code>)</strong> y lanzan <code>Main.java</code> para comprobar que las funcionalidades de los 3 o 4 integrantes corren juntas sin errores.</li>
+<li><strong>Etiquetado colaborativo <code>v0.5.0</code> en IntelliJ IDEA:</strong><ul>
+<li>El <strong>Responsable material</strong> (en <code>Y-01</code>, <code>L-02</code>, <code>L-03</code>) o el <strong>Coordinador</strong> (en los equipos de 3 miembros) abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong>, hace clic derecho sobre el último commit en <code>origin/main</code> y pulsa <strong>New Tag...</strong> <span class="arithmatex">\(\rightarrow\)</span> escribe <strong><code>v0.5.0</code></strong>.</li>
+<li>Pulsa <strong><code>Ctrl + Shift + K</code></strong> (<em>Push</em>), activa la casilla inferior <strong><code>Push Tags</code></strong> (<code>All</code> o <code>Current Branch</code>) y pulsa <strong>Push</strong>.</li>
+<li>El resto del equipo pulsa <strong><code>Ctrl + T</code></strong> y verifica en <strong>Git ➔ Log</strong> que la etiqueta <strong><code>v0.5.0</code></strong> aparece fijada sobre <code>main</code> en todos los ordenadores.</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h5 id="kata-2-optativa-cinturon-marron-nivel-avanzado-publicar-una-github-release-oficial-v050">Kata 2 · Optativa (cinturón marrón / nivel avanzado). Publicar una <em>GitHub Release</em> oficial <code>v0.5.0</code><a class="headerlink" href="#kata-2-optativa-cinturon-marron-nivel-avanzado-publicar-una-github-release-oficial-v050" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> convertir el tag técnico en una entrega oficial documentada dentro de GitHub.</li>
+<li><strong>Misión:</strong></li>
+<li>En GitHub, entra en la barra lateral derecha ➔ <strong>Releases</strong> ➔ <strong>Draft a new release</strong>.</li>
+<li>En <strong>Choose a tag</strong>, selecciona <strong><code>v0.5.0</code></strong> (ya publicada desde IntelliJ en la Kata 1).</li>
+<li>Como título de la release escribe: <code>v0.5.0 - Primer Incremento Grupal (Sprint 5)</code>.</li>
+<li>En la descripción, utiliza el botón <strong>Generate release notes</strong> (GitHub listará automáticamente todas las <em>Pull Requests</em> fusionadas y sus autores) y organiza un breve resumen de lo implementado (<code>Added</code>, <code>Changed</code>, <code>Fixed</code>).</li>
+<li>Pulsa <strong>Publish release</strong>.</li>
+</ul>
+<hr />
+<h5 id="kata-3-optativa-cinturon-negro-hacker-azahartech-auditoria-de-contribucion-y-limpieza-en-git-log-e-insights">Kata 3 · Optativa (cinturón negro / «hacker AzaharTech»). Auditoría de contribución y limpieza en <em>Git Log</em> e <em>Insights</em><a class="headerlink" href="#kata-3-optativa-cinturon-negro-hacker-azahartech-auditoria-de-contribucion-y-limpieza-en-git-log-e-insights" title="Permanent link">&para;</a></h5>
+<ul>
+<li><strong>Objetivo:</strong> verificar la salud histórica del repositorio antes de dar por cerrado el Sprint 5.</li>
+<li><strong>Misión:</strong></li>
+<li>En IntelliJ IDEA, abre <strong>Git ➔ Log (<code>Alt + 9</code>)</strong> y utiliza el filtro superior <strong>User</strong> para revisar los commits aportados por cada miembro del equipo y confirmar que todos usaron Conventional Commits claros.</li>
+<li>En GitHub, abre <strong>Branches</strong> y comprueba que <strong>no quedan ramas <code>feature/...</code> antiguas sin borrar</strong> tras su fusión (solo debe permanecer <code>main</code> limpia, o en todo caso una rama documentada que pase explícitamente al Sprint 6).</li>
+<li>Abre en GitHub <strong>Insights ➔ Network</strong> para visualizar el grafo completo de colaboración paralela del equipo desde el Día 25 hasta el tag <code>v0.5.0</code>.</li>
+</ul>
+<hr />
+<h4 id="entregables-de-la-sesion_2">Entregables de la sesión<a class="headerlink" href="#entregables-de-la-sesion_2" title="Permanent link">&para;</a></h4>
+<p>Al finalizar el Día 29, el repositorio grupal debe tener <code>main</code> compilando, el tag <strong><code>v0.5.0</code></strong> publicado y el <strong>Apartado 5</strong> añadido a <strong><code>ed/docs/trabajo-equipo.md</code></strong> (preparando la exposición en vivo del Día 30):</p>
+<pre class="mermaid"><code>flowchart TD
+    subgraph Entregable["Entregables del Día 29"]
+        E1["main compilable con el incremento integrado del Sprint 5"]
+        E2["Tag v0.5.0 visible en GitHub (Push Tags desde IntelliJ)"]
+        E3["README.md raíz actualizado con equipo, roles y versión v0.5.0"]
+        E4["ed/docs/trabajo-equipo.md (Apartado 5: Métricas, DoD y Retrospectiva)"]
+    end
+    E1 --&gt; E2
+    E3 --&gt; E2
+    E4 --&gt; E2</code></pre>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Elemento en el proyecto</th>
+<th style="text-align: left;">Contenido técnico aportado</th>
+<th style="text-align: left;">Operación gráfica en IntelliJ IDEA / GitHub</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong><code>main</code> + <code>tag v0.5.0</code></strong></td>
+<td style="text-align: left;">Código grupal consolidado que supera la <em>Definition of Done</em> y queda congelado con etiqueta semántica <code>v0.5.0</code>.</td>
+<td style="text-align: left;">PRs cerradas ➔ <code>Ctrl + T</code> ➔ <code>Ctrl + F9</code> ➔ <strong>New Tag...</strong> ➔ <code>Ctrl + Shift + K</code> (<strong>Push Tags</strong>).</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>README.md</code> raíz</strong></td>
+<td style="text-align: left;">Ficha de proyecto, integrantes/roles reales, funcionalidades de <code>v0.5.0</code> e instrucciones de ejecución.</td>
+<td style="text-align: left;">Rama corta ➔ <code>Ctrl + K</code> ➔ <strong>Commit and Push</strong> ➔ PR a <code>main</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ed/docs/trabajo-equipo.md</code></strong></td>
+<td style="text-align: left;"><strong>Apartado 5.</strong> Velocidad real (SP completados vs. comprometidos), checklist DoD y tabla de <em>Sprint Retrospective</em>.</td>
+<td style="text-align: left;">Edición por el <strong>Secretario</strong> (antes de fijar o actualizando el tag final) ➔ PR a <code>main</code>.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Consejo práctico sobre el orden del <code>tag v0.5.0</code>:</strong> Fusionad primero la PR del <code>README.md</code> y la PR del <strong>Apartado 5</strong> de <code>ed/docs/trabajo-equipo.md</code> en <code>main</code>, y cread el <strong><code>tag v0.5.0</code></strong> sobre ese último commit ya completo (si ya lo habíais creado antes de subir la documentación, en la Kata 1 del Día 30 os bastará con moverlo o lanzar <code>v0.5.1</code>).</p>
+</blockquote>
+<h5 id="plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-5">Plantilla a añadir en <code>ed/docs/trabajo-equipo.md</code> (Apartado 5):<a class="headerlink" href="#plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-5" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="gu">## Apartado 5: Cierre del Sprint 5: Velocidad, DoD, Retrospectiva y Tag v0.5.0</span>
+
+<span class="gu">### 1. Métricas de cierre y Definition of Done (DoD)</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Versión etiquetada:**</span> <span class="sb">`v0.5.0`</span> (sobre el último commit estable de <span class="sb">`main`</span>)
+<span class="k">-</span><span class="w"> </span><span class="gs">**Story Points comprometidos inicialmente:**</span> <span class="sb">`[Ej.: 18 SP]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Story Points completados en `Done`:**</span> <span class="sb">`[Ej.: 16 SP]`</span> (Velocidad real del equipo en Sprint 5)
+<span class="k">-</span><span class="w"> </span><span class="gs">**Tarjetas movidas al Sprint 6 (si aplica):**</span> <span class="sb">`[Ninguna / #ID y motivo]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Verificación DoD en `main`:**</span>
+<span class="w">  </span><span class="k">- [ ]</span> Todas las funcionalidades del sprint entraron mediante <span class="ge">*Pull Request*</span> revisada.
+<span class="w">  </span><span class="k">- [ ]</span> El proyecto compila (<span class="sb">`Ctrl + F9`</span>) y ejecuta sin errores tras sincronizar (<span class="sb">`Ctrl + T`</span>).
+<span class="w">  </span><span class="k">- [ ]</span> <span class="sb">`README.md`</span> actualizado y ramas obsoletas eliminadas en local y en <span class="sb">`origin`</span>.
+
+<span class="gu">### 2. Sprint Retrospective (Start · Stop · Continue)</span>
+| Categoría | Reflexión acordada por el equipo | Acción concreta para aplicar en el Sprint 6 |
+| :--- | :--- | :--- |
+| <span class="gs">**Start**</span> <span class="ge">*(Empezar)*</span> | <span class="sb">`[Ej.: Hacer Fetch y revisar tablero al arranque de cada sesión]`</span> | <span class="sb">`[Ej.: El Coordinador dedica los primeros 3 min a Walk the Board]`</span> |
+| <span class="gs">**Stop**</span> <span class="ge">*(Dejar de hacer)*</span> | <span class="sb">`[Ej.: Acumular 3 días de código sin abrir PR]`</span> | <span class="sb">`[Ej.: Abrir PRs más pequeñas cada 1–2 sesiones]`</span> |
+| <span class="gs">**Continue**</span> <span class="ge">*(Seguir)*</span> | <span class="sb">`[Ej.: Revisión cruzada constructiva antes de Merge]`</span> | <span class="sb">`[Ej.: Mantener la rueda de Code Review por roles]`</span> |
+</code></pre></div>
+<blockquote>
+<p><strong>Avance para el Día 30 (1 sesión):</strong> En la próxima sesión celebraremos la <strong>Sprint Review</strong> en directo en el aula: el <strong>Portavoz</strong> y el equipo ejecutarán la versión <strong><code>v0.5.0</code></strong> delante de toda la clase en una demostración de 4 minutos, cerraremos la auditoría final del Sprint 5 y veremos cómo blindaremos estas clases con <strong>pruebas unitarias automatizadas (JUnit 5)</strong> en el <strong>Sprint 6</strong>.</p>
+</blockquote>
+<hr />
+<h3 id="dia-30-1-sesion">Día 30 - 1 sesión<a class="headerlink" href="#dia-30-1-sesion" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Formato de sesión única (55 minutos):</strong> Celebramos la <strong>Sprint Review</strong> oficial del Sprint 5 en vivo (<strong>25 min</strong> de demos por equipos), completamos la <strong>auditoría final del repositorio y cierre documental</strong> (<strong>15 min</strong>) y tendemos el <strong>puente técnico hacia el Sprint 6</strong> (<strong>10 min</strong>), tras un breve arranque de protocolo (<strong>5 min</strong>).</p>
+</blockquote>
+<hr />
+<h4 id="1-caso-guia-en-azahartech-hoy-habla-el-codigo-en-main-5-min">1. Caso guía en AzaharTech: «Hoy habla el código en <code>main</code>» (5 min)<a class="headerlink" href="#1-caso-guia-en-azahartech-hoy-habla-el-codigo-en-main-5-min" title="Permanent link">&para;</a></h4>
+<p>Viernes 29 de enero de 2027. Última sesión del Sprint 5 en <strong>AzaharTech</strong>. En la sala esperan los representantes del <strong>IES El Caminàs</strong> y el resto de compañeros para asistir a la primera <strong>Sprint Review</strong> grupal de <strong>Aula Y</strong> y <strong>Aula L</strong>.</p>
+<p><strong>Laia Claramunt</strong> abre la sesión recordando las reglas del juego:</p>
+<blockquote>
+<p><em>«En una <strong>Sprint Review</strong> real no venimos a leer una presentación bonita sobre lo que queríamos programar. Venimos a ejecutar el <strong>incremento real</strong> que habéis integrado en <strong><code>main</code></strong> bajo la etiqueta <strong><code>v0.5.0</code></strong>, enseñar cómo ha fluido vuestro tablero <strong>Kanban</strong> y escuchar el feedback de quien va a usar el producto.</em></p>
+<p><em>Si durante la demostración salta un bug pequeño o alguien sugiere una mejora, no se oculta ni se improvisa código en <code>main</code>: el Secretario lo registra como nuevo <strong>Issue</strong> candidato para el <strong>Sprint 6</strong>».</em></p>
+</blockquote>
+<hr />
+<h4 id="2-sprint-review-en-vivo-por-equipos-25-min">2. <em>Sprint Review</em> en vivo por equipos (25 min)<a class="headerlink" href="#2-sprint-review-en-vivo-por-equipos-25-min" title="Permanent link">&para;</a></h4>
+<p>Los <strong>4 equipos de cada aula</strong> (<code>Equipo 01</code> a <code>Equipo 04</code>, ya sea en <strong>Aula Y</strong> o en <strong>Aula L</strong>) exponen por orden su incremento <strong><code>v0.5.0</code></strong> en turnos cronometrados de <strong>6 minutos por equipo</strong> (<strong>4 min</strong> de demostración + <strong>2 min</strong> de preguntas y feedback):</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Tiempo</th>
+<th style="text-align: left;">Quién interviene</th>
+<th style="text-align: left;">Qué muestra en el proyector</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><strong>0:00 – 1:00</strong></td>
+<td style="text-align: left;"><strong>Portavoz</strong></td>
+<td style="text-align: left;">Presenta el proyecto asignado (<em>Aventura conversacional</em>, <em>Motor de recomendación</em>, <em>Cotizador cloud</em>, <em>Bóveda de contraseñas</em> o <em>Simulador de físicas 2D</em>), los roles del equipo, el tablero en <strong>GitHub Projects</strong> (tarjetas en <code>Done</code> y velocidad real en Story Points) y la etiqueta/release <strong><code>v0.5.0</code></strong>.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>1:00 – 3:15</strong></td>
+<td style="text-align: left;"><strong>Coordinador</strong> / <strong>Resp. material</strong> <em>(y equipo)</em></td>
+<td style="text-align: left;">Abre IntelliJ IDEA en <strong><code>main</code></strong> actualizada (<code>Ctrl + T</code>), enseña brevemente en <strong>Git ➔ Log (<code>Alt + 9</code>)</strong> la convergencia de ramas compartidas hasta <strong><code>v0.5.0</code></strong>, y <strong>ejecuta la aplicación en consola</strong> probando las funcionalidades de colecciones (<code>ArrayList</code>, <code>HashMap</code>) y validaciones regex del sprint.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>3:15 – 4:00</strong></td>
+<td style="text-align: left;"><strong>Secretario</strong></td>
+<td style="text-align: left;">Expone en 30 segundos la acción <strong>Start</strong> acordada en su <em>Retrospectiva</em> para mejorar en el Sprint 6.</td>
+</tr>
+<tr>
+<td style="text-align: center;"><strong>4:00 – 6:00</strong></td>
+<td style="text-align: left;"><strong>Resto del aula + Docente</strong></td>
+<td style="text-align: left;">Feedback constructivo: un equipo compañero y el docente formulan una pregunta técnica o sugerencia funcional (que el Secretario anota como <em>Issue</em> de mejora).</td>
+</tr>
+</tbody>
+</table>
+<h5 id="guia-de-observacion-activa-para-los-equipos-que-escuchan">Guía de observación activa para los equipos que escuchan<a class="headerlink" href="#guia-de-observacion-activa-para-los-equipos-que-escuchan" title="Permanent link">&para;</a></h5>
+<p>Mientras un equipo expone, los otros tres equipos verifican cuatro indicadores objetivos:
+* ¿Arranca y se ejecuta desde la rama <strong><code>main</code></strong> (<code>v0.5.0</code>) sin cambiar a ramas locales?
+* ¿Se aprecia trabajo paralelo real de los <strong>3 o 4 miembros</strong> en <strong>GitHub Projects</strong> y <strong>Git Log</strong>?
+* ¿Se han resuelto e integrado las clases de colecciones sin errores de compilación?
+* ¿Qué buena idea de diseño o de flujo ágil podemos copiar para nuestro equipo en el Sprint 6?</p>
+<hr />
+<h4 id="3-auditoria-final-del-sprint-5-y-cierre-de-eddocstrabajo-equipomd-15-min">3. Auditoría final del Sprint 5 y cierre de <code>ed/docs/trabajo-equipo.md</code> (15 min)<a class="headerlink" href="#3-auditoria-final-del-sprint-5-y-cierre-de-eddocstrabajo-equipomd-15-min" title="Permanent link">&para;</a></h4>
+<p>Terminadas las cuatro demostraciones, cada equipo realiza la limpieza y el cierre definitivo del Sprint 5 en <strong>GitHub</strong> e <strong>IntelliJ IDEA</strong>:</p>
+<pre class="mermaid"><code>flowchart LR
+    A["1. Feedback de la Review&lt;br/&gt;➔ Nuevos Issues en Backlog"] --&gt; B["2. Tareas no cerradas&lt;br/&gt;➔ Movidas a Backlog Sprint 6"]
+    B --&gt; C["3. Verificar ramas limpias&lt;br/&gt;(solo main en origin)"]
+    C --&gt; D["4. Añadir Apartado 6 en&lt;br/&gt;ed/docs/trabajo-equipo.md"]
+    D --&gt; E["5. PR final ➔ Merge en main&lt;br/&gt;(v0.5.0 / v0.5.1 si hubo parche)"]</code></pre>
+<ol>
+<li><strong>Registrar el feedback en GitHub.</strong> El <strong>Secretario</strong> (o <strong>Portavoz</strong>) crea en el repositorio al menos <strong>1 o 2 <em>Issues</em> nuevos</strong> en la columna <code>Backlog</code> con las mejoras o incidencias detectadas durante la <em>Sprint Review</em>.</li>
+<li><strong>Limpiar el tablero Kanban.</strong> Ninguna tarjeta a medias debe quedarse atascada en <code>In Progress</code> al cambiar de sprint. Lo que no superó la <em>Definition of Done</em> vuelve a <code>Backlog</code> / <code>To Do</code> para priorizarse en el Sprint 6.</li>
+<li><strong>Comprobar higiene de ramas.</strong> Verificad en GitHub (<strong>Branches</strong>) que las ramas temporales del Sprint 5 están borradas y en IntelliJ pulsad <strong><code>Ctrl + T</code></strong> sobre <code>main</code>.</li>
+<li><strong>Completar el Apartado 6 en <code>ed/docs/trabajo-equipo.md</code>.</strong> Añadid el acta de cierre de la <em>Sprint Review</em> mediante una rama corta (<code>feature/docs-review-d30</code>) y su PR correspondiente. <em>(Nota: si ya habíais fijado <code>v0.5.0</code> en el Día 29 antes de este acta final, dejad <code>v0.5.0</code> como etiqueta de cierre técnico del código o publicad <strong><code>v0.5.1</code></strong> tras integrar este último documento si queréis que la Release incluya también el acta).</em></li>
+</ol>
+<h5 id="plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-6-cierre-definitivo">Plantilla a añadir en <code>ed/docs/trabajo-equipo.md</code> (Apartado 6 — Cierre definitivo):<a class="headerlink" href="#plantilla-a-anadir-en-eddocstrabajo-equipomd-apartado-6-cierre-definitivo" title="Permanent link">&para;</a></h5>
+<div class="highlight"><pre><span></span><code><span class="gu">## Apartado 6: Acta de Sprint Review y auditoría final del Sprint 5</span>
+
+<span class="gu">### 1. Resultado de la Sprint Review (Día 30)</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Fecha de demostración:**</span> <span class="sb">`29/01/2027`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Versión demostrada en vivo desde `main`:**</span> <span class="sb">`v0.5.0`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Funcionalidades demostradas en consola:**</span> <span class="sb">`[Ej.: Alta, consulta en HashMap, listado con ArrayList y validación regex]`</span>
+<span class="k">-</span><span class="w"> </span><span class="gs">**Feedback / sugerencias recibidas del aula y docente:**</span>
+<span class="w">  </span><span class="k">-</span><span class="w"> </span><span class="sb">`[Ej.: Validar duplicados al insertar sin distinguir mayúsculas/minúsculas -&gt; Issue #...]`</span>
+<span class="w">  </span><span class="k">-</span><span class="w"> </span><span class="sb">`[Ej.: Extraer mensajes de menú para preparar pruebas automáticas -&gt; Issue #...]`</span>
+
+<span class="gu">### 2. Checklist final de auditoría del Sprint 5 (Apartados 1 a 6)</span>
+<span class="k">- [x]</span> <span class="gs">**Ap. 1:**</span> Identificación del equipo (<span class="sb">`Aula Y/L - Eq 0X`</span>), roles oficiales, Kanban inicial y Story Points.
+<span class="k">- [x]</span> <span class="gs">**Ap. 2:**</span> Registro de <span class="ge">*Daily Scrum*</span>, <span class="ge">*Code Review*</span> cruzado y primer ciclo completo hasta <span class="sb">`Done`</span>.
+<span class="k">- [x]</span> <span class="gs">**Ap. 3:**</span> Resolución visual de conflictos mediante <span class="ge">*3-Way Merge*</span> en IntelliJ IDEA.
+<span class="k">- [x]</span> <span class="gs">**Ap. 4:**</span> Política <span class="ge">*Merge vs. Rebase*</span>, higiene <span class="sb">`.gitignore`</span> y protección/acuerdo sobre <span class="sb">`main`</span>.
+<span class="k">- [x]</span> <span class="gs">**Ap. 5:**</span> Velocidad final medida, verificación DoD, <span class="ge">*Retrospectiva*</span> (<span class="sb">`Start/Stop/Continue`</span>) y tag <span class="sb">`v0.5.0`</span>.
+<span class="k">- [x]</span> <span class="gs">**Ap. 6:**</span> Demostración en <span class="ge">*Sprint Review*</span>, registro de feedback en <span class="ge">*Issues*</span> y ramas limpias para el Sprint 6.
+</code></pre></div>
+<hr />
+<h4 id="4-puente-al-sprint-6-por-que-probar-a-mano-en-consola-ya-no-basta-10-min">4. Puente al Sprint 6: «¿Por qué probar a mano en consola ya no basta?» (10 min)<a class="headerlink" href="#4-puente-al-sprint-6-por-que-probar-a-mano-en-consola-ya-no-basta-10-min" title="Permanent link">&para;</a></h4>
+<p>Con todos los repositorios cerrados y sincronizados, <strong>Pau Ferrer</strong> y <strong>Alba Torres</strong> proyectan un último reto antes de despedir enero:</p>
+<blockquote>
+<p><em>«Durante los últimos 25 minutos habéis demostrado vuestro programa probándolo a mano en la consola: tecleando datos, viendo si la lista o el <code>HashMap</code> respondían bien. Eso funciona cuando tienes 3 clases pequeñas.</em></p>
+<p><em>Pero la semana que viene arranca el <strong>Sprint 6</strong>, y en Programación vais a dar el mayor salto conceptual del curso: <strong>POO avanzada (herencia, clases abstractas, interfaces y polimorfismo)</strong>.</em></p>
+<p><em>Cuando empecéis a refactorizar y extender vuestras clases actuales, ¿cómo estaréis seguros en <strong>1 segundo</strong> —cada vez que alguien abra una Pull Request— de que un cambio en una subclase no ha roto los métodos de <code>ArrayList</code> y <code>HashMap</code> que hoy sí funcionaban?»</em></p>
+</blockquote>
+<p><strong>Laia Claramunt</strong> desvela la respuesta con la que arrancaremos la <strong>Semana 16 (Sprint 6)</strong>:</p>
+<ul>
+<li><strong>En el Sprint 6 no probaremos con herencia compleja a ciegas:</strong> usaremos <strong>JUnit 5</strong> en Entornos de Desarrollo para escribir <strong>pruebas unitarias automatizadas</strong> (<code>assertEquals</code>, <code>assertTrue</code>, <em>dobles de prueba / mocks</em>) precisamente sobre estas colecciones y métodos del <strong>Sprint 5</strong> que ya conocéis y tenéis funcionando.</li>
+<li>Así, a partir del próximo sprint, antes de pulsar <strong>Approve</strong> en cualquier <em>Pull Request</em>, un solo clic en <strong>Run Tests</strong> en IntelliJ IDEA os garantizará que todo el equipo sigue teniendo el código blindado.</li>
+</ul>
+<hr />
+<h4 id="resumen-de-entrega-completa-del-sprint-5">Resumen de entrega completa del Sprint 5<a class="headerlink" href="#resumen-de-entrega-completa-del-sprint-5" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Elemento evaluable en GitHub / Aules</th>
+<th style="text-align: left;">Evidencia esperada al cierre del Día 30</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><strong>Tablero GitHub Projects</strong></td>
+<td style="text-align: left;">Tareas del Sprint 5 cerradas en <code>Done</code> con <em>Story Points</em>, y feedback del Día 30 registrado en <code>Backlog</code>.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong>Rama <code>main</code> y Tag <code>v0.5.0</code></strong></td>
+<td style="text-align: left;">Proyecto Java compilable y ejecutable, historial colaborativo vía PRs con conflictos resueltos y tag <strong><code>v0.5.0</code></strong> publicado.</td>
+</tr>
+<tr>
+<td style="text-align: left;"><strong><code>ed/docs/trabajo-equipo.md</code></strong></td>
+<td style="text-align: left;">Memoria técnica grupal completa (<strong>Apartados 1 al 6</strong>) integrada en <code>main</code> mediante commits convencionales y PRs.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.top", "navigation.sections", "search.highlight", "search.suggest", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-svg.js"></script>
+      
+    
+  </body>
+</html>
